@@ -1483,35 +1483,6 @@
   gap: var(--space-3);
 }
 
-.camel-whatsapp-float {
-  position: fixed;
-  right: var(--space-3);
-  bottom: var(--space-3);
-  z-index: 45;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 16px;
-  background-color: rgba(18, 18, 18, 0.88);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  color: var(--camel-text);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: var(--camel-radius-btn);
-  box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.8);
-  font-size: 0.8125rem;
-  transition: border-color 180ms ease, transform 180ms ease;
-}
-
-.camel-whatsapp-float:hover {
-  border-color: var(--camel-accent);
-  transform: translateY(-2px);
-}
-
-.camel-whatsapp-float svg {
-  color: var(--camel-accent);
-}
-
 /* =========================================================
    8. QUICK-VIEW MODAL, CART DRAWER & EXPRESS CHECKOUT
    ========================================================= */
@@ -2240,12 +2211,6 @@ html[data-theme="light"] .camel-swatch__fill {
 
 html[data-theme="light"] .camel-footer {
   background-color: var(--camel-cream);
-}
-
-html[data-theme="light"] .camel-whatsapp-float {
-  background-color: rgba(250, 247, 241, 0.94);
-  border-color: var(--camel-border);
-  box-shadow: 0 10px 24px -12px var(--camel-shadow);
 }
 
 html[data-theme="light"] .camel-modal__backdrop,

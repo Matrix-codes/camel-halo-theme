@@ -97,20 +97,6 @@
 
     {% sections 'footer-group' %}
 
-    {%- if settings.whatsapp_enabled and settings.whatsapp_number != blank -%}
-      {%- assign wa_number = settings.whatsapp_number | remove: '+' | remove: ' ' | remove: '-' -%}
-      <a
-        href="https://wa.me/{{ wa_number }}?text={{ settings.whatsapp_message | url_encode }}"
-        class="camel-whatsapp-float"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="{{ settings.whatsapp_label | default: 'Chat on WhatsApp' | escape }}"
-      >
-        {% render 'tabler-icon', name: 'whatsapp', size: 18 %}
-        <span>{{ settings.whatsapp_label | default: 'WhatsApp' | escape }}</span>
-      </a>
-    {%- endif -%}
-
     {% render 'camel-modals' %}
 
     <script src="{{ 'camel-theme.js' | asset_url }}" defer="defer"></script>

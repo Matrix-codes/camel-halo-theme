@@ -176,36 +176,6 @@
     ]
   },
   {
-    "name": "WhatsApp Support",
-    "settings": [
-      {
-        "type": "checkbox",
-        "id": "whatsapp_enabled",
-        "label": "Show floating WhatsApp button",
-        "default": true
-      },
-      {
-        "type": "text",
-        "id": "whatsapp_number",
-        "label": "WhatsApp Phone Number",
-        "info": "Country code + number without + or spaces (e.g. 919876543210)",
-        "default": "919876543210"
-      },
-      {
-        "type": "text",
-        "id": "whatsapp_label",
-        "label": "Button Accessible / Hover Label",
-        "default": "Chat on WhatsApp"
-      },
-      {
-        "type": "text",
-        "id": "whatsapp_message",
-        "label": "Default Prefilled Message",
-        "default": "Hi Camel team, I have a question about your stainless steel flasks."
-      }
-    ]
-  },
-  {
     "name": "Favicon",
     "settings": [
       {

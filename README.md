@@ -19,7 +19,6 @@ Shopify connects directly to this repository because all Shopify theme directori
   - **Colors**: switch `Default Color Mode` (`Dark Luxury` or `Light Editorial`), customize background, card, border, ink, muted, and accent colors. Users can also toggle Dark / Light live in the header.
   - **Typography**: edit `Headings Font`, `Body Font`, and font scales (`Manrope` + `Instrument Serif` + `Inter`).
   - **Layout & Radii**: adjust container width, spacing scale, and button/card/block radii.
-  - **WhatsApp Concierge**: enable/disable floating button, set phone number, label, and prefilled message.
 - **Sections** (all editable via `{% schema %}`):
   - `camel-header.liquid` — wordmark, navigation menu or links, cart label
   - `camel-hero.liquid` — eyebrow, heading (`SplitText`), subtext, primary & secondary CTAs, background video/poster, 241-frame scroll sequence or 6-layer PNG/WebP stack, and 6 layer callout blocks
