@@ -78,13 +78,94 @@
     },
     "manifesto": {
       "type": "camel-manifesto",
+      "blocks": {
+        "layer_1": {
+          "type": "layer",
+          "settings": {
+            "code": "01",
+            "short_label": "Cap",
+            "title": "Threaded Steel Cap",
+            "metric": "100% Leakproof",
+            "description": "Machined 304 steel threads lock tight inside backpacks and gym bags.",
+            "zone": "cap"
+          }
+        },
+        "layer_2": {
+          "type": "layer",
+          "settings": {
+            "code": "02",
+            "short_label": "Seal",
+            "title": "Food-Grade Silicone Seal",
+            "metric": "BPA-Free Grade",
+            "description": "Compression-molded ring seals thermal transfer and eliminates drips.",
+            "zone": "gasket"
+          }
+        },
+        "layer_3": {
+          "type": "layer",
+          "settings": {
+            "code": "03",
+            "short_label": "Collar",
+            "title": "Wide-Mouth Collar",
+            "metric": "1.8mm Lip",
+            "description": "Rounded ice-cube-ready rim engineered for smooth, splash-free pouring.",
+            "zone": "collar"
+          }
+        },
+        "layer_4": {
+          "type": "layer",
+          "settings": {
+            "code": "04",
+            "short_label": "Shell",
+            "title": "Powder-Coated Outer Shell",
+            "metric": "Anti-Chip Coat",
+            "description": "Tactile matte armor resists scratches, sweat marks, and cupholder wear.",
+            "zone": "shell"
+          }
+        },
+        "layer_5": {
+          "type": "layer",
+          "settings": {
+            "code": "05",
+            "short_label": "Vacuum",
+            "title": "Copper-Lined Vacuum Core",
+            "metric": "Dual-Wall 304",
+            "description": "Copper barrier reflects radiant heat inward while the vacuum blocks conduction.",
+            "zone": "core"
+          }
+        },
+        "layer_6": {
+          "type": "layer",
+          "settings": {
+            "code": "06",
+            "short_label": "Base",
+            "title": "Silent Silicone Base",
+            "metric": "Zero Desk Noise",
+            "description": "Soft acoustic bumper cushions every set-down on glass, marble, or desks.",
+            "zone": "base"
+          }
+        }
+      },
+      "block_order": [
+        "layer_1",
+        "layer_2",
+        "layer_3",
+        "layer_4",
+        "layer_5",
+        "layer_6"
+      ],
       "settings": {
         "left_meta": "EST 2019 · 304 STEEL",
         "center_meta": "PRECISION VACUUM ARCHITECTURE",
         "right_meta": "24H COLD · 12H+ HOT",
         "statement": "We believe everyday hydration should hold temperature without noise. Six sealed layers of stainless steel engineered to stay ice cold or steaming hot from dawn to midnight.",
         "subline": "Zero condensation. Taste-neutral interior.",
-        "subline_accent": "Built to outlast every season."
+        "subline_accent": "Built to outlast every season.",
+        "show_interactive_lab": true,
+        "lab_kicker": "INTERACTIVE CUTAWAY · TAP A LAYER",
+        "cold_start_temp": 2,
+        "hot_start_temp": 92,
+        "ambient_temp": 24
       }
     },
     "shop_by_use": {

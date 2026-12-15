@@ -221,6 +221,159 @@
     });
   }
 
+  function initManifestoInteractiveLab() {
+    var sections = document.querySelectorAll('[data-manifesto]');
+    if (!sections.length) return;
+
+    sections.forEach(function (sec) {
+      if (sec.dataset.labBound === 'true') return;
+      sec.dataset.labBound = 'true';
+
+      // Subtle cursor spotlight across the dark/light manifesto canvas
+      sec.addEventListener('pointermove', function (e) {
+        if (e.pointerType !== 'mouse') return;
+        var rect = sec.getBoundingClientRect();
+        var x = ((e.clientX - rect.left) / Math.max(1, rect.width)) * 100;
+        var y = ((e.clientY - rect.top) / Math.max(1, rect.height)) * 100;
+        sec.style.setProperty('--spot-x', x.toFixed(1) + '%');
+        sec.style.setProperty('--spot-y', y.toFixed(1) + '%');
+      }, { passive: true });
+
+      var lab = sec.querySelector('[data-manifesto-lab]');
+      if (!lab) return;
+
+      // 1. 6-Layer Cutaway Explorer
+      var tabs = Array.prototype.slice.call(lab.querySelectorAll('[data-lab-tab]'));
+      var zones = Array.prototype.slice.call(lab.querySelectorAll('.camel-lab__zone'));
+      var codeEl = lab.querySelector('[data-lab-code]');
+      var titleEl = lab.querySelector('[data-lab-title]');
+      var metricEl = lab.querySelector('[data-lab-metric]');
+      var descEl = lab.querySelector('[data-lab-desc]');
+      var prevBtn = lab.querySelector('[data-lab-prev]');
+      var nextBtn = lab.querySelector('[data-lab-next]');
+      var activeIdx = 0;
+
+      function setLayer(index) {
+        if (!tabs.length) return;
+        activeIdx = (index + tabs.length) % tabs.length;
+        var tab = tabs[activeIdx];
+        var zoneName = tab.dataset.zone || '';
+
+        tabs.forEach(function (t, i) {
+          var isOn = i === activeIdx;
+          t.classList.toggle('is-active', isOn);
+          t.setAttribute('aria-selected', isOn ? 'true' : 'false');
+        });
+
+        zones.forEach(function (z) {
+          z.classList.toggle('is-active', z.dataset.zone === zoneName);
+        });
+
+        if (codeEl) codeEl.textContent = 'LAYER ' + (tab.dataset.code || ('0' + (activeIdx + 1)));
+        if (titleEl) titleEl.textContent = tab.dataset.title || '';
+        if (metricEl) metricEl.textContent = tab.dataset.metric || '';
+        if (descEl) descEl.textContent = tab.dataset.desc || '';
+      }
+
+      tabs.forEach(function (tab, idx) {
+        tab.addEventListener('click', function () {
+          setLayer(idx);
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          setLayer(activeIdx - 1);
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          setLayer(activeIdx + 1);
+        });
+      }
+      setLayer(0);
+
+      // 2. Live 24-Hour Thermal Hold Simulator
+      var modeBtns = Array.prototype.slice.call(lab.querySelectorAll('[data-thermal-mode]'));
+      var slider = lab.querySelector('[data-thermal-slider]');
+      var ticks = Array.prototype.slice.call(lab.querySelectorAll('[data-thermal-jump]'));
+      var tempEl = lab.querySelector('[data-thermal-temp]');
+      var hourEl = lab.querySelector('[data-thermal-hour]');
+      var retEl = lab.querySelector('[data-thermal-retention]');
+      var barEl = lab.querySelector('[data-thermal-bar]');
+      var statusEl = lab.querySelector('[data-thermal-status]');
+
+      var coldStart = parseFloat(lab.dataset.coldStart || '2');
+      var hotStart = parseFloat(lab.dataset.hotStart || '92');
+      var ambient = parseFloat(lab.dataset.ambientTemp || '24');
+      var mode = 'cold';
+
+      function updateThermal() {
+        var hours = slider ? parseInt(slider.value || '12', 10) : 12;
+        var frac = Math.max(0, Math.min(1, hours / 24));
+        var temp;
+        var retention;
+        var status;
+
+        if (mode === 'cold') {
+          // 24h ice-cold curve: gradual rise from coldStart toward ~6.5°C
+          var coldGain = 4.6 * Math.pow(frac, 1.15);
+          temp = coldStart + coldGain;
+          retention = Math.round(100 - (coldGain / Math.max(1, ambient - coldStart)) * 100);
+          if (hours === 0) status = 'Sealed at ' + coldStart + '°C. Double-wall vacuum engaged.';
+          else if (hours <= 12) status = 'Zero exterior condensation. Still crisp below 5°C.';
+          else status = 'Refreshingly cold after ' + hours + 'h — condensation-free exterior.';
+        } else {
+          // 24h piping-hot curve: holds >= 66°C past 12h, ~54°C by 24h
+          var hotDrop = 38 * Math.pow(frac, 1.08);
+          temp = hotStart - hotDrop;
+          retention = Math.round(100 - (hotDrop / Math.max(1, hotStart - ambient)) * 100);
+          if (hours === 0) status = 'Freshly poured at ' + hotStart + '°C. Copper core reflecting heat.';
+          else if (hours <= 12) status = 'Steaming hot coffee/tea above 68°C for 12+ hours.';
+          else status = 'Warm sip-ready even past midnight (' + Math.round(temp) + '°C).';
+        }
+
+        if (tempEl) tempEl.textContent = (mode === 'cold' ? temp.toFixed(1) : Math.round(temp)) + '°C';
+        if (hourEl) hourEl.textContent = hours + (hours === 1 ? ' hr' : ' hrs');
+        if (retEl) retEl.textContent = Math.max(40, retention) + '% retained';
+        if (barEl) {
+          barEl.style.width = Math.max(40, retention) + '%';
+          barEl.classList.toggle('is-hot', mode === 'hot');
+        }
+        if (statusEl) statusEl.textContent = status;
+
+        ticks.forEach(function (tick) {
+          tick.classList.toggle('is-active', parseInt(tick.dataset.thermalJump || '-1', 10) === hours);
+        });
+      }
+
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          mode = btn.dataset.thermalMode === 'hot' ? 'hot' : 'cold';
+          modeBtns.forEach(function (b) {
+            var active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          updateThermal();
+        });
+      });
+
+      if (slider) {
+        slider.addEventListener('input', updateThermal);
+      }
+
+      ticks.forEach(function (tick) {
+        tick.addEventListener('click', function () {
+          if (slider) slider.value = tick.dataset.thermalJump || '0';
+          updateThermal();
+        });
+      });
+
+      updateThermal();
+    });
+  }
+
   function initSectionReveals() {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
       return;
@@ -1025,11 +1178,17 @@
     initBottleExplode();
     initHeroScrollSequence();
     initManifestoScrollFill();
+    initManifestoInteractiveLab();
     initSectionReveals();
     initBottleCatalog();
     initColorSwitcher();
     initBottleQuickViewAndCart();
     initHotProof();
     initHeroVideoMobileGuard();
+  });
+
+  document.addEventListener('shopify:section:load', function () {
+    initManifestoScrollFill();
+    initManifestoInteractiveLab();
   });
 })();

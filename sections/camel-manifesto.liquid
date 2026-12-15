@@ -1,5 +1,6 @@
 <section id="manifesto" class="camel-manifesto" data-manifesto data-section-id="{{ section.id }}">
-  <div class="camel-container">
+  <div class="camel-manifesto__spotlight" aria-hidden="true"></div>
+  <div class="camel-container camel-manifesto__inner">
     <div class="camel-manifesto__bar">
       <span class="camel-manifesto__meta">{{ section.settings.left_meta | default: 'EST 2019 · 304 STEEL' | escape }}</span>
       <span class="camel-manifesto__meta camel-manifesto__meta--center">{{ section.settings.center_meta | default: 'PRECISION VACUUM ARCHITECTURE' | escape }}</span>
@@ -19,6 +20,164 @@
         </p>
       {%- endif -%}
     </div>
+
+    {%- if section.settings.show_interactive_lab != false -%}
+      {%- assign layer_blocks = section.blocks | where: 'type', 'layer' -%}
+      <div
+        class="camel-manifesto__lab"
+        data-manifesto-lab
+        data-cold-start="{{ section.settings.cold_start_temp | default: 2 }}"
+        data-hot-start="{{ section.settings.hot_start_temp | default: 92 }}"
+        data-ambient-temp="{{ section.settings.ambient_temp | default: 24 }}"
+      >
+        <!-- Left: Interactive 6-Layer Cutaway Inspector -->
+        <div class="camel-lab__layers">
+          <div class="camel-lab__head">
+            <span class="camel-lab__kicker">{{ section.settings.lab_kicker | default: 'INTERACTIVE CUTAWAY · TAP A LAYER' | escape }}</span>
+            <div class="camel-lab__arrows">
+              <button type="button" class="camel-lab__arrow" data-lab-prev aria-label="Previous layer">‹</button>
+              <button type="button" class="camel-lab__arrow" data-lab-next aria-label="Next layer">›</button>
+            </div>
+          </div>
+
+          <div class="camel-lab__stage">
+            <div class="camel-lab__diagram" aria-hidden="true">
+              <svg viewBox="0 0 180 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="camel-lab__svg">
+                <!-- Podium -->
+                <ellipse cx="90" cy="264" rx="52" ry="7" fill="currentColor" opacity="0.12" />
+                <!-- Zone: cap -->
+                <g class="camel-lab__zone" data-zone="cap">
+                  <rect x="61" y="20" width="58" height="28" rx="6" stroke="currentColor" stroke-width="1.6" />
+                  <line x1="66" y1="29" x2="114" y2="29" stroke="currentColor" stroke-width="1.2" opacity="0.6" />
+                  <circle cx="136" cy="34" r="3" fill="currentColor" class="camel-lab__dot" />
+                </g>
+                <!-- Zone: gasket -->
+                <g class="camel-lab__zone" data-zone="gasket">
+                  <rect x="64" y="52" width="52" height="8" rx="4" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="136" cy="56" r="3" fill="currentColor" class="camel-lab__dot" />
+                </g>
+                <!-- Zone: collar -->
+                <g class="camel-lab__zone" data-zone="collar">
+                  <path d="M64 64 H116 L128 92 H52 L64 64 Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                  <circle cx="142" cy="78" r="3" fill="currentColor" class="camel-lab__dot" />
+                </g>
+                <!-- Zone: shell -->
+                <g class="camel-lab__zone" data-zone="shell">
+                  <rect x="46" y="94" width="88" height="148" rx="10" stroke="currentColor" stroke-width="1.6" />
+                  <text x="90" y="172" text-anchor="middle" font-family="sans-serif" font-size="9" letter-spacing="3.5" fill="currentColor" opacity="0.7">CAMEL</text>
+                  <circle cx="146" cy="140" r="3" fill="currentColor" class="camel-lab__dot" />
+                </g>
+                <!-- Zone: core -->
+                <g class="camel-lab__zone" data-zone="core">
+                  <rect x="55" y="103" width="70" height="130" rx="6" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 3" />
+                  <circle cx="146" cy="186" r="3" fill="currentColor" class="camel-lab__dot" />
+                </g>
+                <!-- Zone: base -->
+                <g class="camel-lab__zone" data-zone="base">
+                  <rect x="49" y="246" width="82" height="12" rx="5" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="142" cy="252" r="3" fill="currentColor" class="camel-lab__dot" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="camel-lab__detail">
+              <div class="camel-lab__pills" role="tablist" aria-label="Flask engineering layers">
+                {%- if layer_blocks.size > 0 -%}
+                  {%- for block in layer_blocks -%}
+                    <button
+                      type="button"
+                      class="camel-lab__pill{% if forloop.first %} is-active{% endif %}"
+                      role="tab"
+                      aria-selected="{% if forloop.first %}true{% else %}false{% endif %}"
+                      data-lab-tab="{{ forloop.index0 }}"
+                      data-zone="{{ block.settings.zone | default: 'shell' | escape }}"
+                      data-code="{{ block.settings.code | default: '01' | escape }}"
+                      data-title="{{ block.settings.title | escape }}"
+                      data-metric="{{ block.settings.metric | escape }}"
+                      data-desc="{{ block.settings.description | escape }}"
+                      {{ block.shopify_attributes }}
+                    >
+                      <span>{{ block.settings.code | default: forloop.index | escape }}</span>
+                      {{ block.settings.short_label | default: block.settings.title | escape }}
+                    </button>
+                  {%- endfor -%}
+                {%- else -%}
+                  <button type="button" class="camel-lab__pill is-active" role="tab" aria-selected="true" data-lab-tab="0" data-zone="cap" data-code="01" data-title="Threaded Steel Cap" data-metric="100% Leakproof" data-desc="Machined 304 steel threads lock tight inside backpacks and gym bags."><span>01</span> Cap</button>
+                  <button type="button" class="camel-lab__pill" role="tab" aria-selected="false" data-lab-tab="1" data-zone="gasket" data-code="02" data-title="Food-Grade Silicone Seal" data-metric="BPA-Free Grade" data-desc="Compression-molded ring seals thermal transfer and eliminates drips."><span>02</span> Seal</button>
+                  <button type="button" class="camel-lab__pill" role="tab" aria-selected="false" data-lab-tab="2" data-zone="collar" data-code="03" data-title="Wide-Mouth Collar" data-metric="1.8mm Lip" data-desc="Rounded ice-cube-ready rim engineered for smooth, splash-free pouring."><span>03</span> Collar</button>
+                  <button type="button" class="camel-lab__pill" role="tab" aria-selected="false" data-lab-tab="3" data-zone="shell" data-code="04" data-title="Powder-Coated Outer Shell" data-metric="Anti-Chip Coat" data-desc="Tactile matte armor resists scratches, sweat marks, and cupholder wear."><span>04</span> Shell</button>
+                  <button type="button" class="camel-lab__pill" role="tab" aria-selected="false" data-lab-tab="4" data-zone="core" data-code="05" data-title="Copper-Lined Vacuum Core" data-metric="Dual-Wall 304" data-desc="Copper barrier reflects radiant heat inward while the vacuum blocks conduction."><span>05</span> Vacuum</button>
+                  <button type="button" class="camel-lab__pill" role="tab" aria-selected="false" data-lab-tab="5" data-zone="base" data-code="06" data-title="Silent Silicone Base" data-metric="Zero Desk Noise" data-desc="Soft acoustic bumper cushions every set-down on glass, marble, or desks."><span>06</span> Base</button>
+                {%- endif -%}
+              </div>
+
+              {%- assign first_layer = layer_blocks.first -%}
+              <div class="camel-lab__readout" aria-live="polite">
+                <div class="camel-lab__readout-top">
+                  <span class="camel-lab__code" data-lab-code>LAYER {{ first_layer.settings.code | default: '01' | escape }}</span>
+                  <span class="camel-lab__metric" data-lab-metric>{{ first_layer.settings.metric | default: '100% Leakproof' | escape }}</span>
+                </div>
+                <h3 class="camel-lab__title" data-lab-title>{{ first_layer.settings.title | default: 'Threaded Steel Cap' | escape }}</h3>
+                <p class="camel-lab__desc" data-lab-desc>{{ first_layer.settings.description | default: 'Machined 304 steel threads lock tight inside backpacks and gym bags.' | escape }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Interactive 24h Thermal Simulator -->
+        <div class="camel-lab__thermal">
+          <div class="camel-lab__head">
+            <span class="camel-lab__kicker">LIVE THERMAL SIMULATOR</span>
+            <div class="camel-lab__modes" role="group" aria-label="Temperature mode">
+              <button type="button" class="camel-lab__mode is-active" data-thermal-mode="cold" aria-pressed="true">Ice Cold · 2°C</button>
+              <button type="button" class="camel-lab__mode" data-thermal-mode="hot" aria-pressed="false">Piping Hot · 92°C</button>
+            </div>
+          </div>
+
+          <div class="camel-lab__temps">
+            <div>
+              <span class="camel-lab__temp-label">CAMEL FLASK CORE</span>
+              <strong class="camel-lab__temp-val" data-thermal-temp>4.1°C</strong>
+            </div>
+            <div class="camel-lab__temp-right">
+              <span class="camel-lab__temp-label">ELAPSED TIME</span>
+              <strong class="camel-lab__hour-val" data-thermal-hour>12 hrs</strong>
+            </div>
+          </div>
+
+          <div class="camel-lab__slider-wrap">
+            <input
+              type="range"
+              min="0"
+              max="24"
+              step="1"
+              value="12"
+              class="camel-lab__slider"
+              data-thermal-slider
+              aria-label="Test retention over 0 to 24 hours"
+            >
+            <div class="camel-lab__ticks">
+              <button type="button" class="camel-lab__tick" data-thermal-jump="0">0h</button>
+              <button type="button" class="camel-lab__tick" data-thermal-jump="6">6h</button>
+              <button type="button" class="camel-lab__tick is-active" data-thermal-jump="12">12h</button>
+              <button type="button" class="camel-lab__tick" data-thermal-jump="18">18h</button>
+              <button type="button" class="camel-lab__tick" data-thermal-jump="24">24h</button>
+            </div>
+          </div>
+
+          <div class="camel-lab__bars">
+            <div class="camel-lab__bar-row">
+              <span>Camel 6-Layer Vacuum</span>
+              <span data-thermal-retention>94% retained</span>
+            </div>
+            <div class="camel-lab__track">
+              <div class="camel-lab__fill" data-thermal-bar style="width: 94%;"></div>
+            </div>
+            <p class="camel-lab__status" data-thermal-status>Zero exterior condensation. Still crisp below 5°C.</p>
+          </div>
+        </div>
+      </div>
+    {%- endif -%}
   </div>
 </section>
 
@@ -62,11 +221,166 @@
       "id": "subline_accent",
       "label": "Italic Accent Phrase",
       "default": "Built to outlast every season."
+    },
+    {
+      "type": "header",
+      "content": "Interactive Vacuum Lab"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_interactive_lab",
+      "label": "Show Interactive Cutaway & Thermal Simulator",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "lab_kicker",
+      "label": "Interactive Lab Heading",
+      "default": "INTERACTIVE CUTAWAY · TAP A LAYER"
+    },
+    {
+      "type": "number",
+      "id": "cold_start_temp",
+      "label": "Cold Start Temp (°C)",
+      "default": 2
+    },
+    {
+      "type": "number",
+      "id": "hot_start_temp",
+      "label": "Hot Start Temp (°C)",
+      "default": 92
+    },
+    {
+      "type": "number",
+      "id": "ambient_temp",
+      "label": "Ambient Room Temp (°C)",
+      "default": 24
+    }
+  ],
+  "blocks": [
+    {
+      "type": "layer",
+      "name": "Engineering Layer",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "text",
+          "id": "code",
+          "label": "Layer Number",
+          "default": "01"
+        },
+        {
+          "type": "text",
+          "id": "short_label",
+          "label": "Pill Short Label",
+          "default": "Cap"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Layer Title",
+          "default": "Threaded Steel Cap"
+        },
+        {
+          "type": "text",
+          "id": "metric",
+          "label": "Engineering Metric Badge",
+          "default": "100% Leakproof"
+        },
+        {
+          "type": "textarea",
+          "id": "description",
+          "label": "Layer Description",
+          "default": "Machined 304 steel threads lock tight inside backpacks and gym bags."
+        },
+        {
+          "type": "select",
+          "id": "zone",
+          "label": "Highlighted Diagram Zone",
+          "default": "cap",
+          "options": [
+            { "value": "cap", "label": "Threaded Cap" },
+            { "value": "gasket", "label": "Silicone Seal Ring" },
+            { "value": "collar", "label": "Wide-Mouth Collar" },
+            { "value": "shell", "label": "304 Outer Shell" },
+            { "value": "core", "label": "Copper Vacuum Core" },
+            { "value": "base", "label": "Silent Silicone Base" }
+          ]
+        }
+      ]
     }
   ],
   "presets": [
     {
-      "name": "Camel Scroll Manifesto"
+      "name": "Camel Scroll Manifesto",
+      "blocks": [
+        {
+          "type": "layer",
+          "settings": {
+            "code": "01",
+            "short_label": "Cap",
+            "title": "Threaded Steel Cap",
+            "metric": "100% Leakproof",
+            "description": "Machined 304 steel threads lock tight inside backpacks and gym bags.",
+            "zone": "cap"
+          }
+        },
+        {
+          "type": "layer",
+          "settings": {
+            "code": "02",
+            "short_label": "Seal",
+            "title": "Food-Grade Silicone Seal",
+            "metric": "BPA-Free Grade",
+            "description": "Compression-molded ring seals thermal transfer and eliminates drips.",
+            "zone": "gasket"
+          }
+        },
+        {
+          "type": "layer",
+          "settings": {
+            "code": "03",
+            "short_label": "Collar",
+            "title": "Wide-Mouth Collar",
+            "metric": "1.8mm Lip",
+            "description": "Rounded ice-cube-ready rim engineered for smooth, splash-free pouring.",
+            "zone": "collar"
+          }
+        },
+        {
+          "type": "layer",
+          "settings": {
+            "code": "04",
+            "short_label": "Shell",
+            "title": "Powder-Coated Outer Shell",
+            "metric": "Anti-Chip Coat",
+            "description": "Tactile matte armor resists scratches, sweat marks, and cupholder wear.",
+            "zone": "shell"
+          }
+        },
+        {
+          "type": "layer",
+          "settings": {
+            "code": "05",
+            "short_label": "Vacuum",
+            "title": "Copper-Lined Vacuum Core",
+            "metric": "Dual-Wall 304",
+            "description": "Copper barrier reflects radiant heat inward while the vacuum blocks conduction.",
+            "zone": "core"
+          }
+        },
+        {
+          "type": "layer",
+          "settings": {
+            "code": "06",
+            "short_label": "Base",
+            "title": "Silent Silicone Base",
+            "metric": "Zero Desk Noise",
+            "description": "Soft acoustic bumper cushions every set-down on glass, marble, or desks.",
+            "zone": "base"
+          }
+        }
+      ]
     }
   ]
 }
