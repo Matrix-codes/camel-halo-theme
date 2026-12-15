@@ -1,0 +1,22 @@
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "camel_header": {
+      "type": "camel-header",
+      "settings": {
+        "wordmark": "CAMEL",
+        "nav_1_label": "Shop",
+        "nav_1_url": "#camel-bottles",
+        "nav_2_label": "Story",
+        "nav_2_url": "#hot-proof",
+        "nav_3_label": "Reviews",
+        "nav_3_url": "#reviews",
+        "cart_label": "Cart"
+      }
+    }
+  },
+  "order": [
+    "camel_header"
+  ]
+}

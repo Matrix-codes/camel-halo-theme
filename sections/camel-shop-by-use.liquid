@@ -1,0 +1,284 @@
+<section id="shop-by-use-{{ section.id }}" class="camel-shop-use">
+  <div class="camel-container">
+    <div class="camel-section-head">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="camel-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+      {%- endif -%}
+      {%- if section.settings.heading != blank -%}
+        <h2 class="camel-section-title">{{ section.settings.heading | escape }}</h2>
+      {%- endif -%}
+      {%- if section.settings.subtitle != blank -%}
+        <p class="camel-section-subtitle">{{ section.settings.subtitle | escape }}</p>
+      {%- endif -%}
+    </div>
+
+    <div class="camel-use-grid">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign target_collection = block.settings.collection
+          assign card_url = routes.all_products_collection_url
+          if target_collection != blank
+            assign card_url = target_collection.url
+          elsif block.settings.fallback_url != blank
+            assign card_url = block.settings.fallback_url
+          endif
+
+          assign fb_img = block.settings.card_image
+          if fb_img == blank and target_collection != blank
+            assign fb_img = target_collection.featured_image
+          endif
+        -%}
+
+        <article class="camel-use-card" {{ block.shopify_attributes }}>
+          <div>
+            <div class="camel-use-card__head">
+              <span class="camel-use-card__icon">
+                {% render 'tabler-icon', name: block.settings.icon, size: 18 %}
+              </span>
+            </div>
+
+            <h3 class="camel-use-card__title">
+              {{ block.settings.title | default: target_collection.title | escape }}
+            </h3>
+            {%- if block.settings.subtitle != blank -%}
+              <p class="camel-use-card__desc">{{ block.settings.subtitle | escape }}</p>
+            {%- endif -%}
+          </div>
+
+          <div class="camel-use-card__media">
+            {% render 'bottle-explode',
+              card_block: block,
+              shared_settings: section.settings,
+              fallback_image: fb_img,
+              fallback_asset: block.settings.default_asset,
+              fallback_alt: block.settings.title,
+              gap: section.settings.explode_gap,
+              compact: true,
+              show_hint: false
+            %}
+          </div>
+
+          {%- liquid
+            assign modal_img_url = ''
+            if fb_img != blank
+              assign modal_img_url = fb_img | image_url: width: 560, format: 'webp'
+            elsif block.settings.default_asset != blank
+              assign modal_img_url = block.settings.default_asset | asset_url
+            endif
+          -%}
+          <a
+            href="{{ card_url }}"
+            class="camel-use-card__link"
+            data-bottle-open
+            data-bottle-title="{{ block.settings.title | default: target_collection.title | escape }}"
+            data-bottle-desc="{{ block.settings.subtitle | escape }}"
+            data-bottle-category="{{ block.settings.title | escape }} Series"
+            data-bottle-image="{{ modal_img_url }}"
+          >
+            <span>{{ block.settings.link_label | default: 'Explore' | escape }}</span>
+            {% render 'tabler-icon', name: 'arrow-right', size: 16 %}
+          </a>
+        </article>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Shop by Use",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Engineered for Everyday Carry"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Shop by use"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Hover any card to inspect the flask layers tailored for your routine."
+    },
+    {
+      "type": "range",
+      "id": "explode_gap",
+      "min": 4,
+      "max": 18,
+      "step": 1,
+      "unit": "px",
+      "label": "Card Explode Distance (--gap)",
+      "default": 9
+    },
+    {
+      "type": "header",
+      "content": "Shared 6-Layer Explode Defaults (Optional)"
+    },
+    {
+      "type": "paragraph",
+      "content": "Used for cards that do not specify custom part layers. If neither card nor shared layers exist, the card shows its normal collection or flask image."
+    },
+    {
+      "type": "image_picker",
+      "id": "part_1_image",
+      "label": "Shared Layer 1 Image"
+    },
+    {
+      "type": "text",
+      "id": "part_1_label",
+      "label": "Shared Layer 1 Label",
+      "default": "Steel Cap"
+    },
+    {
+      "type": "image_picker",
+      "id": "part_2_image",
+      "label": "Shared Layer 2 Image"
+    },
+    {
+      "type": "text",
+      "id": "part_2_label",
+      "label": "Shared Layer 2 Label",
+      "default": "Silicone Gasket"
+    },
+    {
+      "type": "image_picker",
+      "id": "part_3_image",
+      "label": "Shared Layer 3 Image"
+    },
+    {
+      "type": "text",
+      "id": "part_3_label",
+      "label": "Shared Layer 3 Label",
+      "default": "Pour Collar"
+    },
+    {
+      "type": "image_picker",
+      "id": "part_4_image",
+      "label": "Shared Layer 4 Image"
+    },
+    {
+      "type": "text",
+      "id": "part_4_label",
+      "label": "Shared Layer 4 Label",
+      "default": "Matte Shell"
+    },
+    {
+      "type": "image_picker",
+      "id": "part_5_image",
+      "label": "Shared Layer 5 Image"
+    },
+    {
+      "type": "text",
+      "id": "part_5_label",
+      "label": "Shared Layer 5 Label",
+      "default": "Vacuum Core"
+    },
+    {
+      "type": "image_picker",
+      "id": "part_6_image",
+      "label": "Shared Layer 6 Image"
+    },
+    {
+      "type": "text",
+      "id": "part_6_label",
+      "label": "Shared Layer 6 Label",
+      "default": "Base Pad"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "use_card",
+      "name": "Use Case Card",
+      "limit": 5,
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Tabler Line Icon",
+          "options": [
+            { "value": "gym", "label": "Gym" },
+            { "value": "office", "label": "Office" },
+            { "value": "travel", "label": "Travel" },
+            { "value": "school", "label": "School" },
+            { "value": "car", "label": "Car" }
+          ],
+          "default": "gym"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Card Title",
+          "default": "Gym"
+        },
+        {
+          "type": "text",
+          "id": "subtitle",
+          "label": "Short Subtitle",
+          "default": "750 ml · Wide ice mouth"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Linked Collection"
+        },
+        {
+          "type": "url",
+          "id": "fallback_url",
+          "label": "Fallback URL (if no collection selected)"
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "Link Label",
+          "default": "Shop collection"
+        },
+        {
+          "type": "image_picker",
+          "id": "card_image",
+          "label": "Normal Flask Image (fallback when no parts)"
+        },
+        {
+          "type": "text",
+          "id": "default_asset",
+          "label": "Bundled Asset Filename (fallback)"
+        },
+        {
+          "type": "header",
+          "content": "Optional Card-Specific 6 Layers"
+        },
+        { "type": "image_picker", "id": "part_1_image", "label": "Layer 1 Image" },
+        { "type": "text", "id": "part_1_label", "label": "Layer 1 Label" },
+        { "type": "image_picker", "id": "part_2_image", "label": "Layer 2 Image" },
+        { "type": "text", "id": "part_2_label", "label": "Layer 2 Label" },
+        { "type": "image_picker", "id": "part_3_image", "label": "Layer 3 Image" },
+        { "type": "text", "id": "part_3_label", "label": "Layer 3 Label" },
+        { "type": "image_picker", "id": "part_4_image", "label": "Layer 4 Image" },
+        { "type": "text", "id": "part_4_label", "label": "Layer 4 Label" },
+        { "type": "image_picker", "id": "part_5_image", "label": "Layer 5 Image" },
+        { "type": "text", "id": "part_5_label", "label": "Layer 5 Label" },
+        { "type": "image_picker", "id": "part_6_image", "label": "Layer 6 Image" },
+        { "type": "text", "id": "part_6_label", "label": "Layer 6 Label" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Camel Shop by Use",
+      "blocks": [
+        { "type": "use_card", "settings": { "icon": "gym", "title": "Gym", "subtitle": "750 ml · Wide ice mouth" } },
+        { "type": "use_card", "settings": { "icon": "office", "title": "Office", "subtitle": "500 ml · Silent desk base" } },
+        { "type": "use_card", "settings": { "icon": "travel", "title": "Travel", "subtitle": "1000 ml · 24h thermal lock" } },
+        { "type": "use_card", "settings": { "icon": "school", "title": "School", "subtitle": "500 ml · Leakproof bag carry" } },
+        { "type": "use_card", "settings": { "icon": "car", "title": "Car", "subtitle": "600 ml · Cup-holder taper" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

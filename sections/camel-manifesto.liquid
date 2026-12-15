@@ -1,0 +1,73 @@
+<section id="manifesto" class="camel-manifesto" data-manifesto data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-manifesto__bar">
+      <span class="camel-manifesto__meta">{{ section.settings.left_meta | default: 'EST 2019 · 304 STEEL' | escape }}</span>
+      <span class="camel-manifesto__meta camel-manifesto__meta--center">{{ section.settings.center_meta | default: 'PRECISION VACUUM ARCHITECTURE' | escape }}</span>
+      <span class="camel-manifesto__meta">{{ section.settings.right_meta | default: '24H COLD · 12H+ HOT' | escape }}</span>
+    </div>
+
+    <div class="camel-manifesto__body">
+      <p class="camel-manifesto__statement" data-manifesto-text>
+        {{ section.settings.statement | escape }}
+      </p>
+      {%- if section.settings.subline != blank -%}
+        <p class="camel-manifesto__sub">
+          {{ section.settings.subline | escape }}
+          {%- if section.settings.subline_accent != blank -%}
+            <em> {{ section.settings.subline_accent | escape }}</em>
+          {%- endif -%}
+        </p>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Scroll Manifesto",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "text",
+      "id": "left_meta",
+      "label": "Left Metadata",
+      "default": "EST 2019 · 304 STEEL"
+    },
+    {
+      "type": "text",
+      "id": "center_meta",
+      "label": "Center Metadata",
+      "default": "PRECISION VACUUM ARCHITECTURE"
+    },
+    {
+      "type": "text",
+      "id": "right_meta",
+      "label": "Right Metadata",
+      "default": "24H COLD · 12H+ HOT"
+    },
+    {
+      "type": "textarea",
+      "id": "statement",
+      "label": "Scroll-Fill Statement",
+      "default": "We believe everyday hydration should hold temperature without noise. Six sealed layers of stainless steel engineered to stay ice cold or steaming hot from dawn to midnight."
+    },
+    {
+      "type": "text",
+      "id": "subline",
+      "label": "Subline",
+      "default": "Zero condensation. Taste-neutral interior."
+    },
+    {
+      "type": "text",
+      "id": "subline_accent",
+      "label": "Italic Accent Phrase",
+      "default": "Built to outlast every season."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Camel Scroll Manifesto"
+    }
+  ]
+}
+{% endschema %}

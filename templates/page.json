@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "main": {
+      "type": "camel-main-page",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

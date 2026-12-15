@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "camel-main-cart",
+      "settings": {
+        "heading": "Your Cart"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

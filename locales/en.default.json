@@ -1,0 +1,25 @@
+{
+  "general": {
+    "accessibility": {
+      "skip_to_content": "Skip to content",
+      "close": "Close",
+      "open_menu": "Open navigation menu",
+      "play_explode": "Inspect flask layers",
+      "collapse_explode": "Assemble flask layers"
+    }
+  },
+  "sections": {
+    "header": {
+      "cart_label": "Cart"
+    },
+    "bottle_explode": {
+      "tap_hint": "Hover or tap to inspect layers",
+      "assembled_hint": "Tap to assemble"
+    },
+    "footer": {
+      "newsletter_success": "Thank you for subscribing.",
+      "newsletter_placeholder": "Email address",
+      "newsletter_submit": "Subscribe"
+    }
+  }
+}

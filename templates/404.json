@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "camel-main-404",
+      "settings": {
+        "heading": "Page not found",
+        "subtext": "The bottle or page you requested is no longer here."
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

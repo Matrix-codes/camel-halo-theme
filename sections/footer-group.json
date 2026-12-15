@@ -1,0 +1,22 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "camel_footer": {
+      "type": "camel-footer",
+      "settings": {
+        "wordmark": "CAMEL",
+        "brand_summary": "Vacuum-insulated 304 stainless steel flasks engineered for daily carry and quiet durability.",
+        "show_newsletter": true,
+        "newsletter_placeholder": "Enter your email",
+        "newsletter_button": "Subscribe",
+        "col_1_heading": "Explore",
+        "col_2_heading": "Policies",
+        "show_bottom_policies": false
+      }
+    }
+  },
+  "order": [
+    "camel_footer"
+  ]
+}

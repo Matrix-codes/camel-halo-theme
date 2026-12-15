@@ -1,0 +1,209 @@
+{% comment %}
+  Bottle Explode Component (snippets/bottle-explode.liquid)
+  Params:
+    - blocks: section.blocks (reads blocks where block.type == 'part')
+    - card_block: optional block from shop-by-use containing part_1_image..part_6_image
+    - fallback_image: image object shown when no part images exist
+    - fallback_alt: alt string for fallback image
+    - gap: CSS --gap distance in px (default 18, compact 9)
+    - compact: boolean (default false)
+    - show_hint: boolean (default true when not compact)
+    - hint_text: optional string
+{% endcomment %}
+
+{%- liquid
+  assign is_compact = compact | default: false
+  assign default_gap = 18
+  if is_compact
+    assign default_gap = 9
+  endif
+  assign explode_gap = gap | default: default_gap
+  assign img_width = 720
+  if is_compact
+    assign img_width = 480
+  endif
+
+  assign active_count = 0
+  assign stage_aspect = '4 / 5'
+  assign part_source = blank
+
+  if card_block != blank
+    for i in (1..6)
+      assign key_img = 'part_' | append: i | append: '_image'
+      if card_block.settings[key_img] != blank
+        assign part_source = card_block.settings
+        assign active_count = active_count | plus: 1
+        if active_count == 1 and card_block.settings[key_img].aspect_ratio
+          assign stage_aspect = card_block.settings[key_img].aspect_ratio
+        endif
+      endif
+    endfor
+
+    if part_source == blank and shared_settings != blank
+      for i in (1..6)
+        assign key_img = 'part_' | append: i | append: '_image'
+        if shared_settings[key_img] != blank
+          assign part_source = shared_settings
+          assign active_count = active_count | plus: 1
+          if active_count == 1 and shared_settings[key_img].aspect_ratio
+            assign stage_aspect = shared_settings[key_img].aspect_ratio
+          endif
+        endif
+      endfor
+    endif
+  endif
+
+  if part_source == blank and blocks != blank
+    for block in blocks
+      if block.type == 'part' and block.settings.image != blank
+        assign active_count = active_count | plus: 1
+        if active_count == 1 and block.settings.image.aspect_ratio
+          assign stage_aspect = block.settings.image.aspect_ratio
+        endif
+      endif
+    endfor
+  endif
+
+  assign half_span = active_count | minus: 1 | divided_by: 2.0
+-%}
+
+<div
+  class="camel-explode{% if is_compact %} camel-explode--compact{% endif %}"
+  style="--gap: {{ explode_gap }}px; --stage-aspect: {{ stage_aspect }};"
+  data-bottle-explode
+>
+  {%- if active_count > 0 -%}
+    <button
+      type="button"
+      class="camel-explode__trigger"
+      aria-expanded="false"
+      aria-label="{{ 'general.accessibility.play_explode' | t }}"
+      data-explode-trigger
+    >
+      <div class="camel-explode__stage">
+        {%- assign layer_idx = 0 -%}
+
+        {%- if part_source != blank -%}
+          {%- for i in (1..6) -%}
+            {%- assign key_img = 'part_' | append: i | append: '_image' -%}
+            {%- assign key_lbl = 'part_' | append: i | append: '_label' -%}
+            {%- assign key_dsc = 'part_' | append: i | append: '_desc' -%}
+            {%- assign part_img = part_source[key_img] -%}
+            {%- if part_img != blank -%}
+              {%- liquid
+                assign offset = layer_idx | minus: half_span
+                assign img_h = img_width | divided_by: part_img.aspect_ratio | round
+                assign anchor_y = layer_idx | times: 14 | plus: 15
+              -%}
+              <div
+                class="camel-explode__layer"
+                style="--layer-index: {{ layer_idx }}; --layer-offset: {{ offset }}; --anchor-y: {{ anchor_y }}%;"
+              >
+                <img
+                  class="camel-explode__img"
+                  src="{{ part_img | image_url: width: img_width, format: 'webp' }}"
+                  alt="{{ part_source[key_lbl] | default: part_img.alt | escape }}"
+                  width="{{ img_width }}"
+                  height="{{ img_h }}"
+                  loading="lazy"
+                  decoding="async"
+                >
+                {%- if part_source[key_lbl] != blank -%}
+                  <div class="camel-explode__callout">
+                    <span class="camel-explode__dot" aria-hidden="true"></span>
+                    <span class="camel-explode__line" aria-hidden="true"></span>
+                    <span class="camel-explode__meta">
+                      <span class="camel-explode__label">{{ part_source[key_lbl] | escape }}</span>
+                      {%- if part_source[key_dsc] != blank -%}
+                        <span class="camel-explode__desc">{{ part_source[key_dsc] | escape }}</span>
+                      {%- endif -%}
+                    </span>
+                  </div>
+                {%- endif -%}
+              </div>
+              {%- assign layer_idx = layer_idx | plus: 1 -%}
+            {%- endif -%}
+          {%- endfor -%}
+
+        {%- else -%}
+          {%- for block in blocks -%}
+            {%- if block.type == 'part' and block.settings.image != blank -%}
+              {%- liquid
+                assign part_img = block.settings.image
+                assign offset = layer_idx | minus: half_span
+                assign img_h = img_width | divided_by: part_img.aspect_ratio | round
+                assign default_anchor = layer_idx | times: 14 | plus: 15
+                assign anchor_y = block.settings.anchor_y | default: default_anchor
+              -%}
+              <div
+                class="camel-explode__layer"
+                style="--layer-index: {{ layer_idx }}; --layer-offset: {{ offset }}; --anchor-y: {{ anchor_y }}%;"
+                {{ block.shopify_attributes }}
+              >
+                <img
+                  class="camel-explode__img"
+                  src="{{ part_img | image_url: width: img_width, format: 'webp' }}"
+                  alt="{{ block.settings.label | default: part_img.alt | escape }}"
+                  width="{{ img_width }}"
+                  height="{{ img_h }}"
+                  loading="lazy"
+                  decoding="async"
+                >
+                {%- if block.settings.label != blank -%}
+                  <div class="camel-explode__callout">
+                    <span class="camel-explode__dot" aria-hidden="true"></span>
+                    <span class="camel-explode__line" aria-hidden="true"></span>
+                    <span class="camel-explode__meta">
+                      <span class="camel-explode__label">{{ block.settings.label | escape }}</span>
+                      {%- if block.settings.description != blank -%}
+                        <span class="camel-explode__desc">{{ block.settings.description | escape }}</span>
+                      {%- endif -%}
+                    </span>
+                  </div>
+                {%- endif -%}
+              </div>
+              {%- assign layer_idx = layer_idx | plus: 1 -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
+      </div>
+    </button>
+
+    {%- if show_hint != false and is_compact == false -%}
+      <p class="camel-explode__hint">
+        {%- if hint_text != blank -%}{{ hint_text | escape }}{%- else -%}{{ 'sections.bottle_explode.tap_hint' | t }}{%- endif -%}
+      </p>
+    {%- endif -%}
+
+  {%- else -%}
+    {%- comment -%} Fallback: normal product/flask image when no part layers exist {%- endcomment -%}
+    <div class="camel-explode__fallback">
+      {%- if fallback_image != blank -%}
+        {%- assign fb_h = img_width | divided_by: fallback_image.aspect_ratio | round -%}
+        <img
+          class="camel-explode__img camel-explode__img--rounded"
+          src="{{ fallback_image | image_url: width: img_width, format: 'webp' }}"
+          alt="{{ fallback_alt | default: fallback_image.alt | escape }}"
+          width="{{ img_width }}"
+          height="{{ fb_h }}"
+          loading="lazy"
+          decoding="async"
+        >
+      {%- elsif fallback_asset != blank -%}
+        <img
+          class="camel-explode__img camel-explode__img--rounded"
+          src="{{ fallback_asset | asset_url }}"
+          alt="{{ fallback_alt | escape }}"
+          width="{{ img_width }}"
+          height="{{ img_width }}"
+          loading="lazy"
+          decoding="async"
+        >
+      {%- else -%}
+        <div class="camel-explode__placeholder">
+          Upload 6 bottle part PNG/WebP layers or a flask image in Theme Editor
+        </div>
+      {%- endif -%}
+    </div>
+  {%- endif -%}
+</div>

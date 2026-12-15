@@ -1,0 +1,27 @@
+{
+  "current": {
+    "default_theme_mode": "dark",
+    "color_white": "#050505",
+    "color_cream": "#0B0B0B",
+    "color_card": "#121212",
+    "color_border": "#262626",
+    "color_text": "#F5F3EE",
+    "color_muted": "#8E8D89",
+    "color_accent": "#C9A461",
+    "color_shadow": "#000000",
+    "type_header_font": "manrope_n5",
+    "heading_scale": 100,
+    "type_body_font": "inter_n4",
+    "body_scale": 100,
+    "load_google_fonts": true,
+    "page_width": 1320,
+    "spacing_unit": 8,
+    "radius_button": 999,
+    "radius_card": 12,
+    "radius_block": 20,
+    "whatsapp_enabled": true,
+    "whatsapp_number": "919876543210",
+    "whatsapp_label": "Concierge",
+    "whatsapp_message": "Hi Camel team, I have a question about your stainless steel flasks."
+  }
+}

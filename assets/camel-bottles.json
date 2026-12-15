@@ -1,0 +1,1274 @@
+[
+  {
+    "handle": "fitsip-blue-dark-blue",
+    "title": "Fitsip Sporty Vacuum Bottle - 600ML - Shades of Blue",
+    "category": "Gym & Sport",
+    "url": "#bottle-fitsip-blue-dark-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/08.jpg?v=1771659495&width=560",
+    "price": 999
+  },
+  {
+    "handle": "fitsip-white-orange",
+    "title": "Fitsip Sporty Vacuum Bottle - 600ML - Tangerine Splash",
+    "category": "Printed & Graphic",
+    "url": "#bottle-fitsip-white-orange",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/07_77891205-2407-4bf7-8ee4-cbfe716a1087.jpg?v=1771659572&width=560",
+    "price": 999
+  },
+  {
+    "handle": "fitsip-orange-pink",
+    "title": "Fitsip Sporty Vacuum Bottle - 600ML - Orange Blush",
+    "category": "Gym & Sport",
+    "url": "#bottle-fitsip-orange-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/05_31994416-a852-4ab8-9f1b-6562ab55d0f0.jpg?v=1771659530&width=560",
+    "price": 999
+  },
+  {
+    "handle": "fitsip-sporty-vacuum-bottle-600ml-grey-black",
+    "title": "Fitsip Sporty Vacuum Bottle - 600ML - Grey Black",
+    "category": "Gym & Sport",
+    "url": "#bottle-fitsip-sporty-vacuum-bottle-600ml-grey-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/06.jpg?v=1771659572&width=560",
+    "price": 999
+  },
+  {
+    "handle": "skyline-red-chex",
+    "title": "SKYLINE - RED CHEX",
+    "category": "Printed & Graphic",
+    "url": "#bottle-skyline-red-chex",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_2a3e6649-cf2d-46e5-904e-ece797663001.jpg?v=1786274884&width=560",
+    "price": 899
+  },
+  {
+    "handle": "skyline-blue-chex",
+    "title": "SKYLINE - BLUE CHEX",
+    "category": "Printed & Graphic",
+    "url": "#bottle-skyline-blue-chex",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_74fa3b06-1703-4d5e-bf2f-29067fd153d2.jpg?v=1786274884&width=560",
+    "price": 899
+  },
+  {
+    "handle": "skyline-purple-chex",
+    "title": "SKYLINE - PURPLE CHEX",
+    "category": "Printed & Graphic",
+    "url": "#bottle-skyline-purple-chex",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_fb6b4801-0d4f-4ab0-863e-b914e77bff33.jpg?v=1786274884&width=560",
+    "price": 899
+  },
+  {
+    "handle": "flair-white-black",
+    "title": "FLAIR Plus  - White & Black",
+    "category": "Gym & Sport",
+    "url": "#bottle-flair-white-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_6ec59b6d-139e-490a-beae-a00a8df7156d.jpg?v=1786102223&width=560",
+    "price": 999
+  },
+  {
+    "handle": "aura-pink",
+    "title": "AURA - PINK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-aura-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_2683c9b9-9b41-4a3b-a512-27482c0fb60f.jpg?v=1786100659&width=560",
+    "price": 899
+  },
+  {
+    "handle": "aura-cyan",
+    "title": "AURA - CYAN",
+    "category": "Everyday Flasks",
+    "url": "#bottle-aura-cyan",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_e729cb20-4b0b-4922-bed3-c46659cd22d8.jpg?v=1786100659&width=560",
+    "price": 899
+  },
+  {
+    "handle": "aura-500-orange",
+    "title": "AURA - ORANGE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-aura-500-orange",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_9ced609d-e321-40ea-aa79-75d524e41a33.jpg?v=1786100660&width=560",
+    "price": 899
+  },
+  {
+    "handle": "aura-blue",
+    "title": "AURA - BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-aura-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/5_5936bfd6-64be-4ea2-95e8-b003983c19bf.jpg?v=1786100660&width=560",
+    "price": 899
+  },
+  {
+    "handle": "aura-black",
+    "title": "AURA - BLACK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-aura-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_777d68ed-4c60-41a5-8b2a-a1770838f64c.jpg?v=1786100659&width=560",
+    "price": 899
+  },
+  {
+    "handle": "oasis-blue",
+    "title": "OASIS - BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_a0356fd3-db66-4409-ac05-e20258c1bff9.jpg?v=1786274567&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vista-vacuum-bottle-pink",
+    "title": "VISTA - PINK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vista-vacuum-bottle-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_893bde0c-cd8f-4694-b876-13323d718635.jpg?v=1786277249&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vista-750-orange",
+    "title": "VISTA - ORANGE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vista-750-orange",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_1f420aaa-0e09-4b21-9c7b-715443315063.jpg?v=1786277249&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vista-black",
+    "title": "VISTA - BLACK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vista-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_6dab5be9-a860-4004-b503-11b5092d0c61.jpg?v=1786277249&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vista-vacuum-bottle-cyan",
+    "title": "VISTA - CYAN",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vista-vacuum-bottle-cyan",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_c9a1d162-9ebf-4158-99cd-9a0df306df51.jpg?v=1786277249&width=560",
+    "price": 899
+  },
+  {
+    "handle": "apex-pink",
+    "title": "APEX - PINK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-apex-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_357f3c66-9874-4894-9752-af0fbc15a957.jpg?v=1786099323&width=560",
+    "price": 899
+  },
+  {
+    "handle": "apex-black",
+    "title": "APEX - BLACK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-apex-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/5_3455aea0-3afd-4302-ba8a-97307af5f910.jpg?v=1786099323&width=560",
+    "price": 899
+  },
+  {
+    "handle": "apex-green",
+    "title": "APEX - GREEN",
+    "category": "Everyday Flasks",
+    "url": "#bottle-apex-green",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_32edc85a-1c5f-44e3-bbe0-87fe43170b11.jpg?v=1786099323&width=560",
+    "price": 899
+  },
+  {
+    "handle": "apex-columbia-blue",
+    "title": "APEX - COLUMBIA BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-apex-columbia-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_fdfac799-643e-4a76-9fe2-b846efcc7aab.jpg?v=1786099323&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vision-plus-blue",
+    "title": "VISION Plus - BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vision-plus-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_cf7f5c8a-eb77-4119-b9fc-f2be7bea030f.jpg?v=1786277069&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vision-plus-red",
+    "title": "VISION Plus - RED",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vision-plus-red",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_32709293-e344-40d6-8a62-b1be2b22c556.jpg?v=1786277069&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vision-plus-black",
+    "title": "VISION Plus - BLACK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vision-plus-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_fdc58462-bd2c-4a9e-a36b-4ac7505920a1.jpg?v=1786277069&width=560",
+    "price": 899
+  },
+  {
+    "handle": "delight-insulated-thermoflask-vacuum-thermos-hot-beverage-upto-12-hrs",
+    "title": "Delight Insulated ThermoFlask Vacuum Thermos - Hot Beverage Upto 12 Hrs",
+    "category": "Everyday Flasks",
+    "url": "#bottle-delight-insulated-thermoflask-vacuum-thermos-hot-beverage-upto-12-hrs",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_99eda3b2-f8b5-449d-b5e1-9153ac814a8e.jpg?v=1786101176&width=560",
+    "price": 899
+  },
+  {
+    "handle": "accord-pink-orange",
+    "title": "ACCORD - PINK & ORANGE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-accord-pink-orange",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_196cfcdf-779d-497a-97b5-f33113736c03.jpg?v=1786099064&width=560",
+    "price": 899
+  },
+  {
+    "handle": "accord-white-purple",
+    "title": "ACCORD - WHITE & PURPLE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-accord-white-purple",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_8845ca11-6af6-467b-8f3c-42443f7c4db8.jpg?v=1786099064&width=560",
+    "price": 899
+  },
+  {
+    "handle": "cg-c-blue",
+    "title": "Premium Mini Vacuum Stainlees Steel Thermos - Blue",
+    "category": "Mini & Pocket",
+    "url": "#bottle-cg-c-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_2112d528-b1a4-4076-889f-0f2c6032205d.jpg?v=1786272412&width=560",
+    "price": 599
+  },
+  {
+    "handle": "cg-c-pink",
+    "title": "Premium Mini Vacuum Stainlees Steel Thermos - Pink",
+    "category": "Mini & Pocket",
+    "url": "#bottle-cg-c-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_bad4ba75-1068-40b8-bb3d-b748ea27df54.jpg?v=1786272412&width=560",
+    "price": 599
+  },
+  {
+    "handle": "cg-c-yellow",
+    "title": "Premium Mini Vacuum Stainlees Steel Thermos - Yellow",
+    "category": "Mini & Pocket",
+    "url": "#bottle-cg-c-yellow",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_6fadfb66-0511-4a6d-aab3-25ce6bc90344.jpg?v=1786272412&width=560",
+    "price": 599
+  },
+  {
+    "handle": "classic-vacuum-coffee-mug",
+    "title": "Classic Vacuum Coffee Mug",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-classic-vacuum-coffee-mug",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_00d79623-2a06-406a-848c-42b025522dd7.jpg?v=1786100583&width=560",
+    "price": 849
+  },
+  {
+    "handle": "csb-50-blue",
+    "title": "CSB 50 - BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-csb-50-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/products/CSB-50-SC.-01_53485d65-ab42-4db2-8887-18445a972215.jpg?v=1750332469&width=560",
+    "price": 899
+  },
+  {
+    "handle": "csb-50-cs-500-blue",
+    "title": "CSB 50 CS 500 - BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-csb-50-cs-500-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_1bbf18b2-35d1-49c4-a4df-9c7a4dae0198.jpg?v=1786101630&width=560",
+    "price": 899
+  },
+  {
+    "handle": "csb-50-cs-500-red",
+    "title": "CSB 50 CS 500 - RED",
+    "category": "Everyday Flasks",
+    "url": "#bottle-csb-50-cs-500-red",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/magnific_give-me-this-type-of-a-im_BmVzbWToQR.jpg?v=1786101630&width=560",
+    "price": 899
+  },
+  {
+    "handle": "life-balloons",
+    "title": "LIFE - BALLOONS",
+    "category": "Printed & Graphic",
+    "url": "#bottle-life-balloons",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_daaac79f-bcfb-4090-b6e1-cac3d57d6233.jpg?v=1786103015&width=560",
+    "price": 899
+  },
+  {
+    "handle": "life-flamingo-blue",
+    "title": "LIFE - FLAMINGO BLUE",
+    "category": "Printed & Graphic",
+    "url": "#bottle-life-flamingo-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_5563cfad-bdd1-4001-bc4f-074405b9dfb6.jpg?v=1786102992&width=560",
+    "price": 899
+  },
+  {
+    "handle": "life-flamingo-pink",
+    "title": "LIFE - FLAMINGO PINK",
+    "category": "Printed & Graphic",
+    "url": "#bottle-life-flamingo-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_d15ead8d-113b-493c-9b63-c8c2c3a174df.jpg?v=1786102885&width=560",
+    "price": 899
+  },
+  {
+    "handle": "life-floral-sunflowers",
+    "title": "LIFE - FLORAL SUNFLOWERS",
+    "category": "Printed & Graphic",
+    "url": "#bottle-life-floral-sunflowers",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_61c92698-de01-44dc-97f1-5c4c5ce15edc.jpg?v=1786102862&width=560",
+    "price": 899
+  },
+  {
+    "handle": "magic-glass-black",
+    "title": "MAGIC GLASS - BLACK",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-magic-glass-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_e3e3e221-4566-4d81-83f8-e50c1eaad808.jpg?v=1786105249&width=560",
+    "price": 899
+  },
+  {
+    "handle": "magic-glass-blue",
+    "title": "MAGIC GLASS - BLUE",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-magic-glass-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_d40695a9-e26b-4ef4-b09d-ddd3f10feb5c.jpg?v=1786105249&width=560",
+    "price": 899
+  },
+  {
+    "handle": "magic-glass-gold",
+    "title": "MAGIC GLASS - GOLD",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-magic-glass-gold",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_daa5e855-9f98-46e2-8336-f2b290770fc5.jpg?v=1786105249&width=560",
+    "price": 899
+  },
+  {
+    "handle": "maxim-black",
+    "title": "Camel Mahal - Rajasthan Heritage Designer Vacuum Tumbler (Rajwadi Black)",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-maxim-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/Maxim_Black_3.jpg?v=1793275632&width=560",
+    "price": 849
+  },
+  {
+    "handle": "maxim-blue",
+    "title": "Camel Mahal - Rajasthan Heritage Designer Vacuum Tumbler (Jodhpuri Blue)",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-maxim-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/Maxim_Blue_3.jpg?v=1793275632&width=560",
+    "price": 849
+  },
+  {
+    "handle": "maxim-yellow",
+    "title": "Camel Mahal - Rajasthan Heritage Designer Vacuum Tumbler (Jaisalmer Yellow)",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-maxim-yellow",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/Maxim_Yellow_3_a8f987b0-1ae3-419e-8235-6016aeee429e.jpg?v=1793275631&width=560",
+    "price": 849
+  },
+  {
+    "handle": "metro-cat-head",
+    "title": "METRO - CAT HEAD",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-cat-head",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_7bcbf626-dfde-46d0-b8c6-e9f7e4582c1f.jpg?v=1786106163&width=560",
+    "price": 899
+  },
+  {
+    "handle": "metro-cat-paws",
+    "title": "METRO - CAT PAWS",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-cat-paws",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/6_b24e7be9-de38-43d4-9366-69391ff6005c.jpg?v=1786106163&width=560",
+    "price": 899
+  },
+  {
+    "handle": "metro-flamingo-blue",
+    "title": "METRO - FLAMINGO BLUE",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-flamingo-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_4a018915-6510-4272-ba99-6706dab952b7.jpg?v=1786106163&width=560",
+    "price": 899
+  },
+  {
+    "handle": "metro-flamingo-pink",
+    "title": "METRO - FLAMINGO PINK",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-flamingo-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_11c1a12c-75ca-4d4b-a27c-03dc9b774911.jpg?v=1786106163&width=560",
+    "price": 899
+  },
+  {
+    "handle": "metro-floral-branches",
+    "title": "METRO - FLORAL BRANCHES",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-floral-branches",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/8_78c102ba-4d4f-4b93-abd6-ff9cb4354a55.jpg?v=1786106163&width=560",
+    "price": 899
+  },
+  {
+    "handle": "metro-floral-sunflowers",
+    "title": "METRO - FLORAL SUNFLOWERS",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-floral-sunflowers",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_9378007e-5e18-4d12-b1e4-e7acbaf66850.jpg?v=1786106163&width=560",
+    "price": 899
+  },
+  {
+    "handle": "metro-sports",
+    "title": "METRO - SPORTS",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-sports",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/7_3270550b-7a42-4b50-a4cf-49cd15f6d5be.jpg?v=1786106163&width=560",
+    "price": 899
+  },
+  {
+    "handle": "metro-sushi",
+    "title": "METRO - SUSHI",
+    "category": "Printed & Graphic",
+    "url": "#bottle-metro-sushi",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/5_2d0f3b15-f400-461a-8b67-c76ad0d4a280.jpg?v=1786106121&width=560",
+    "price": 899
+  },
+  {
+    "handle": "play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-cream-pink",
+    "title": "Play Kids 450ML Double Wall Vacuum Sipper Bottle with Neck Strap - Cream & Pink",
+    "category": "Kids",
+    "url": "#bottle-play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-cream-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_ce9c0598-7dee-43b2-bb9f-14bbf128eb2c.jpg?v=1786274735&width=560",
+    "price": 749
+  },
+  {
+    "handle": "play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-green-yellow",
+    "title": "Play Kids 450ML Double Wall Vacuum Sipper Bottle with Neck Strap - Green & Yellow",
+    "category": "Kids",
+    "url": "#bottle-play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-green-yellow",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_f688a015-c9d4-401c-8cfa-ccc69e6f877f.jpg?v=1786274735&width=560",
+    "price": 749
+  },
+  {
+    "handle": "play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-red-white",
+    "title": "Play Kids 450ML Double Wall Vacuum Sipper Bottle with Neck Strap - Red & White",
+    "category": "Kids",
+    "url": "#bottle-play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-red-white",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_f44b3995-3705-462d-9e74-510c4d0485b8.jpg?v=1786274735&width=560",
+    "price": 749
+  },
+  {
+    "handle": "play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-yellow-blue",
+    "title": "Play Kids 450ML Double Wall Vacuum Sipper Bottle with Neck Strap - Yellow & Blue",
+    "category": "Kids",
+    "url": "#bottle-play-kids-450ml-double-wall-vacuum-sipper-bottle-with-neck-strap-yellow-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_c6d8bd0c-5613-4387-8862-45b613bb4d07.jpg?v=1786274735&width=560",
+    "price": 749
+  },
+  {
+    "handle": "soul-black",
+    "title": "SOUL - BLACK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-soul-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_5f344dd7-1763-4d52-a8ee-500236c8f295.jpg?v=1786275225&width=560",
+    "price": 899
+  },
+  {
+    "handle": "soul-blue",
+    "title": "SOUL - BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-soul-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_e5f865c2-4a71-4bf8-a425-43baab64686e.jpg?v=1786275225&width=560",
+    "price": 899
+  },
+  {
+    "handle": "spark-blue-ombre",
+    "title": "Spark Blue Ombre 1000ML Double Wall Vacuum Bottle - Hot Upto 6 Hrs & Cold Upto 12 Hrs",
+    "category": "Everyday Flasks",
+    "url": "#bottle-spark-blue-ombre",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_8410e3b7-8f09-47f0-9c9d-5eeb88c4842a.png?v=1764578491&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "spark-orange-dark-pink",
+    "title": "Spark Orange & Dark Pink 1000ML Double Wall Vacuum Bottle - Hot Upto 6 Hrs & Cold Upto 12 Hrs",
+    "category": "Everyday Flasks",
+    "url": "#bottle-spark-orange-dark-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_6b97f318-d2c2-474c-9da7-71de5085b050.png?v=1764578491&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "spark-black-red",
+    "title": "Spark Black & Red 1000ML Double Wall Vacuum Bottle - Hot Upto 6 Hrs & Cold Upto 12 Hrs",
+    "category": "Everyday Flasks",
+    "url": "#bottle-spark-black-red",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_adec9252-b7ae-4361-8e14-1c2e56c82730.png?v=1764578491&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "spark-grey-yellow",
+    "title": "Spark Cream & Grey 1000ML Double Wall Vacuum Bottle - Hot Upto 6 Hrs & Cold Upto 12 Hrs",
+    "category": "Everyday Flasks",
+    "url": "#bottle-spark-grey-yellow",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_8d40a002-d078-4b8d-84c1-8c6091c30073.png?v=1764578491&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "wonder-blue-sky-blue",
+    "title": "Wonder Kids 550 ML Hot & Cold Vacuum Thermos Sipper & Cup Bottle with Neck Strap Zipper Cover - Shades of Blue",
+    "category": "Kids",
+    "url": "#bottle-wonder-blue-sky-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_c47ba4ef-d806-485f-9eb2-0168440c8a52.jpg?v=1786277654&width=560",
+    "price": 749
+  },
+  {
+    "handle": "wonder-blue-yellow",
+    "title": "Wonder Kids 550 ML Hot & Cold Vacuum Thermos Sipper & Cup Bottle with Neck Strap Zipper Cover - Blue & Yellow",
+    "category": "Kids",
+    "url": "#bottle-wonder-blue-yellow",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_5a2106b0-3e59-4d7e-a369-f1b6dde64213.jpg?v=1786277654&width=560",
+    "price": 749
+  },
+  {
+    "handle": "wonder-orange-cream",
+    "title": "Wonder Kids 550 ML Hot & Cold Vacuum Thermos Sipper & Cup Bottle with Neck Strap Zipper Cover - Cream & Orange",
+    "category": "Kids",
+    "url": "#bottle-wonder-orange-cream",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_d9d150a5-94cc-4bea-811d-1618af1f3794.jpg?v=1786277655&width=560",
+    "price": 749
+  },
+  {
+    "handle": "wonder-pink-blue",
+    "title": "Wonder Kids 550 ML Hot & Cold Vacuum Thermos Sipper & Cup Bottle with Neck Strap Zipper Cover - Pink & Blue",
+    "category": "Kids",
+    "url": "#bottle-wonder-pink-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_98b5d17d-4af5-421b-a7fc-12b77194106b.jpg?v=1786277655&width=560",
+    "price": 749
+  },
+  {
+    "handle": "accord-green",
+    "title": "ACCORD - GREEN",
+    "category": "Everyday Flasks",
+    "url": "#bottle-accord-green",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_34ff9c52-a688-4061-bc58-a42e6d572ef0.jpg?v=1786099064&width=560",
+    "price": 899
+  },
+  {
+    "handle": "skyline-cream-chex",
+    "title": "SKYLINE - CREAM CHEX",
+    "category": "Printed & Graphic",
+    "url": "#bottle-skyline-cream-chex",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_ec037cf0-480c-4474-a095-3f466d6d3a9b.jpg?v=1786274885&width=560",
+    "price": 899
+  },
+  {
+    "handle": "luxura-grey",
+    "title": "Luxura Sports & Gym Vacuum Insulated Hot & Cold Bottle - Grey",
+    "category": "Gym & Sport",
+    "url": "#bottle-luxura-grey",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_lime_grey.png?v=1795001604&width=560",
+    "price": 999
+  },
+  {
+    "handle": "luxura-blue",
+    "title": "Luxura Sports & Gym Vacuum Insulated Hot & Cold Bottle - Dark Blue",
+    "category": "Gym & Sport",
+    "url": "#bottle-luxura-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_navy_orange.png?v=1795001603&width=560",
+    "price": 999
+  },
+  {
+    "handle": "luxura-pink",
+    "title": "Luxura Sports & Gym Vacuum Insulated Hot & Cold Bottle - Baby Pink",
+    "category": "Gym & Sport",
+    "url": "#bottle-luxura-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_pink_brown.png?v=1795001603&width=560",
+    "price": 999
+  },
+  {
+    "handle": "luxura-teal",
+    "title": "Luxura Sports & Gym Vacuum Insulated Hot & Cold Bottle - Teal",
+    "category": "Gym & Sport",
+    "url": "#bottle-luxura-teal",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_teal_yellow.png?v=1795001604&width=560",
+    "price": 999
+  },
+  {
+    "handle": "magsnap-black-matte",
+    "title": "MAGSNAP - BLACK MATTE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-magsnap-black-matte",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/5_88fa27e7-1f42-4fb5-ae64-24d684511dac.jpg?v=1786105734&width=560",
+    "price": 999
+  },
+  {
+    "handle": "magsnap-black-metallic",
+    "title": "MAGSNAP - BLACK METALLIC",
+    "category": "Everyday Flasks",
+    "url": "#bottle-magsnap-black-metallic",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/6_cc6f3b43-0bba-4d5a-89d5-6e58f23cf251.jpg?v=1786105734&width=560",
+    "price": 999
+  },
+  {
+    "handle": "magsnap-white-matte",
+    "title": "MAGSNAP - WHITE MATTE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-magsnap-white-matte",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_315e70aa-19a0-45b9-a9c0-d32563d29d02.jpg?v=1786105734&width=560",
+    "price": 999
+  },
+  {
+    "handle": "magsnap-blue-stripes",
+    "title": "MAGSNAP - BLUE STRIPES",
+    "category": "Everyday Flasks",
+    "url": "#bottle-magsnap-blue-stripes",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_1ea771e8-8eb6-4add-b7c5-78e1848078de.jpg?v=1786105734&width=560",
+    "price": 999
+  },
+  {
+    "handle": "magsnap-blue-abstract",
+    "title": "MAGSNAP - BLUE ABSTRACT",
+    "category": "Everyday Flasks",
+    "url": "#bottle-magsnap-blue-abstract",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_294f253a-ac82-4587-8e67-40030a81145b.jpg?v=1786105734&width=560",
+    "price": 999
+  },
+  {
+    "handle": "magsnap-purple-abstract",
+    "title": "MAGSNAP - PURPLE ABSTRACT",
+    "category": "Everyday Flasks",
+    "url": "#bottle-magsnap-purple-abstract",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/7.jpg?v=1786105735&width=560",
+    "price": 999
+  },
+  {
+    "handle": "magsnap-red-abstract",
+    "title": "MAGSNAP - RED ABSTRACT",
+    "category": "Everyday Flasks",
+    "url": "#bottle-magsnap-red-abstract",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_af23fcf9-89b6-41ae-9c5f-0de4c4ce46e6.jpg?v=1786105734&width=560",
+    "price": 999
+  },
+  {
+    "handle": "vibrant-pink",
+    "title": "VIBRANT - PINK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vibrant-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_df554cea-5cef-4d51-b71f-88437c02d097.jpg?v=1786276952&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vibrant-cyan",
+    "title": "VIBRANT - CYAN",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vibrant-cyan",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_f1092484-7210-4b09-afa5-4c0b6b8dfa68.jpg?v=1786276952&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vibrant-midnight-blue",
+    "title": "VIBRANT - MIDNIGHT BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vibrant-midnight-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_3519b6cf-9d85-4833-944f-89944a5d987c.jpg?v=1786276952&width=560",
+    "price": 899
+  },
+  {
+    "handle": "vibrant-grey",
+    "title": "VIBRANT - GREY",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vibrant-grey",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_60711eaf-482c-4161-a3e6-71c3e923137b.jpg?v=1786276952&width=560",
+    "price": 899
+  },
+  {
+    "handle": "oasis-black",
+    "title": "OASIS - BLACK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/5_afbecdd5-8046-4375-b016-997a180dae74.jpg?v=1786274567&width=560",
+    "price": 899
+  },
+  {
+    "handle": "oasis-pink",
+    "title": "OASIS - PINK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_f5c702f8-a02d-4028-a825-2ea015c7efdd.jpg?v=1786274567&width=560",
+    "price": 899
+  },
+  {
+    "handle": "oasis-orange",
+    "title": "OASIS - ORANGE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-orange",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_3614641c-f4d4-4e3a-b630-614b37bc0fa4.jpg?v=1786274567&width=560",
+    "price": 899
+  },
+  {
+    "handle": "oasis-cyan",
+    "title": "OASIS - CYAN",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-cyan",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_01dbe91b-286f-4a84-a220-7998e6300490.jpg?v=1786274567&width=560",
+    "price": 899
+  },
+  {
+    "handle": "niyara-pink-orange",
+    "title": "NIYARA - PINK ORANGE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-niyara-pink-orange",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_26aacf38-cdcd-4b0b-9fc3-8655cf967c43.jpg?v=1786273663&width=560",
+    "price": 899
+  },
+  {
+    "handle": "niyara-red-white",
+    "title": "NIYARA - RED WHITE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-niyara-red-white",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_0800dbf0-6b1f-45d0-af45-c76c55191d07.jpg?v=1786273663&width=560",
+    "price": 899
+  },
+  {
+    "handle": "niyara-blue-gradient",
+    "title": "NIYARA - BLUE GRADIENT",
+    "category": "Everyday Flasks",
+    "url": "#bottle-niyara-blue-gradient",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_f91491e0-4199-4b46-a440-c2ed8dd331a9.jpg?v=1786273663&width=560",
+    "price": 899
+  },
+  {
+    "handle": "niyara-black-blue",
+    "title": "NIYARA -  BLACK BLUE",
+    "category": "Everyday Flasks",
+    "url": "#bottle-niyara-black-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_af4b1134-077f-4218-946e-183da7561ce9.jpg?v=1786273663&width=560",
+    "price": 899
+  },
+  {
+    "handle": "flair-yellow-pink",
+    "title": "FLAIR Plus  - Yellow & Pink",
+    "category": "Gym & Sport",
+    "url": "#bottle-flair-yellow-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_a1a631c3-3f90-4cad-8886-3fb445cca80c.jpg?v=1786102223&width=560",
+    "price": 999
+  },
+  {
+    "handle": "flair-blue-pink",
+    "title": "FLAIR Plus  - BLUE & PINK",
+    "category": "Gym & Sport",
+    "url": "#bottle-flair-blue-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_def92dd0-c778-4377-a62d-97a8f4ac3ef2.jpg?v=1786102223&width=560",
+    "price": 999
+  },
+  {
+    "handle": "flair-light-blue-navy-blue",
+    "title": "FLAIR Plus - Light Blue & Navy Blue",
+    "category": "Gym & Sport",
+    "url": "#bottle-flair-light-blue-navy-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_7c63d8e9-8eb5-408e-98da-ff55dcd5b22e.jpg?v=1786102223&width=560",
+    "price": 999
+  },
+  {
+    "handle": "ares-black",
+    "title": "ARES - BLACK",
+    "category": "Everyday Flasks",
+    "url": "#bottle-ares-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_d208b004-f3c0-4cdf-9529-675269d44679.jpg?v=1786100023&width=560",
+    "price": 899
+  },
+  {
+    "handle": "2-in-1-travel-tumbler-cyan",
+    "title": "2 IN 1 TRAVEL TUMBLER - CYAN",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-2-in-1-travel-tumbler-cyan",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_da9121d3-59aa-40cc-a0b1-e32d0e64e401.jpg?v=1786098837&width=560",
+    "price": 849
+  },
+  {
+    "handle": "ample-pocket-size-mini-vacuum-flask-black",
+    "title": "Ample Pocket Size Mini Vacuum Flask - Black",
+    "category": "Mini & Pocket",
+    "url": "#bottle-ample-pocket-size-mini-vacuum-flask-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/WhatsApp_Image_2026-10-22_at_5.32.31_PM.jpg?v=1792670680&width=560",
+    "price": 599
+  },
+  {
+    "handle": "ample-pocket-size-mini-vacuum-flask-blue",
+    "title": "Ample Pocket Size Mini Vacuum Flask - Light Blue",
+    "category": "Mini & Pocket",
+    "url": "#bottle-ample-pocket-size-mini-vacuum-flask-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/WhatsApp_Image_2026-10-22_at_5.32.31_PM_2.jpg?v=1792670761&width=560",
+    "price": 599
+  },
+  {
+    "handle": "soul-pluse-white",
+    "title": "Soul Plus - White",
+    "category": "Everyday Flasks",
+    "url": "#bottle-soul-pluse-white",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_badaa3ed-2a18-4339-9602-2365560a4ec3.jpg?v=1786275014&width=560",
+    "price": 899
+  },
+  {
+    "handle": "flair-sports-vacuum-insulated-hot-cold-dual-shade-bottle-750-ml",
+    "title": "Flair Sports Vacuum Insulated Hot & Cold Dual Shade Bottle - 750 ML",
+    "category": "Gym & Sport",
+    "url": "#bottle-flair-sports-vacuum-insulated-hot-cold-dual-shade-bottle-750-ml",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/Flair_A__1.png?v=1771668418&width=560",
+    "price": 999
+  },
+  {
+    "handle": "camel-magic-double-wall-vacuum-glass-with-lid-200-ml",
+    "title": "Camel Magic Double Wall Vacuum Glass with Lid - 200 ML",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-camel-magic-double-wall-vacuum-glass-with-lid-200-ml",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/CamleEcommerce__0011_Group14.jpg?v=1772796349&width=560",
+    "price": 899
+  },
+  {
+    "handle": "relax-mug-x-eva",
+    "title": "Relax Mug x Eva",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-relax-mug-x-eva",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/041_a6e467cc-1847-4179-95e9-efde5ff93467.png?v=1756446759&width=560",
+    "price": 849
+  },
+  {
+    "handle": "terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip-classic-black",
+    "title": "Terra Stainless Steel Vaccum Insulated Water Bottle with Rubber Grip - Classic Black",
+    "category": "Gym & Sport",
+    "url": "#bottle-terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip-classic-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/magnific_give-me-thid-1-bottle-ima_fFINRHRCDY.jpg?v=1786276021&width=560",
+    "price": 999
+  },
+  {
+    "handle": "essentia-quickflip-double-wall-vacuum-tumbler-with-stylish-handle-olive-green",
+    "title": "Essentia Quickflip Double Wall Vacuum Tumbler with Stylish Handle - Olive Green",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-essentia-quickflip-double-wall-vacuum-tumbler-with-stylish-handle-olive-green",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_c2c21c5a-2561-4df4-b42c-d23caaadf48e.jpg?v=1786101701&width=560",
+    "price": 849
+  },
+  {
+    "handle": "nova-stainless-steel-double-wall-vacuum-water-bottle-classic-black",
+    "title": "Nova Stainless Steel Double Wall Vacuum Water Bottle - Classic Black",
+    "category": "Everyday Flasks",
+    "url": "#bottle-nova-stainless-steel-double-wall-vacuum-water-bottle-classic-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_024703f2-6760-4a15-8341-3e6e83cfc5d3.jpg?v=1786273834&width=560",
+    "price": 899
+  },
+  {
+    "handle": "terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip-blush-pink",
+    "title": "Terra Stainless Steel Vaccum Insulated Water Bottle with Rubber Grip - Blush Pink",
+    "category": "Gym & Sport",
+    "url": "#bottle-terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip-blush-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ChatGPT_Image_Jul_3_2026_11_25_45_AM.png?v=1786276021&width=560",
+    "price": 999
+  },
+  {
+    "handle": "terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip-sky-blue",
+    "title": "Terra Stainless Steel Vaccum Insulated Water Bottle with Rubber Grip - Sky Blue",
+    "category": "Gym & Sport",
+    "url": "#bottle-terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip-sky-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/magnific_give-me-this-same-to-same_CHt6DKKEEy.jpg?v=1786276021&width=560",
+    "price": 999
+  },
+  {
+    "handle": "essentia-quickflip-double-wall-vacuum-tumbler-with-stylish-handle-midnight-blue",
+    "title": "Essentia Quickflip Double Wall Vacuum Tumbler with Stylish Handle - Midnight Blue",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-essentia-quickflip-double-wall-vacuum-tumbler-with-stylish-handle-midnight-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_acab12b9-fe4c-448e-89a2-d38495419d62.jpg?v=1786101701&width=560",
+    "price": 849
+  },
+  {
+    "handle": "essentia-quickflip-double-wall-vacuum-tumbler-with-stylish-handle-arctic-white",
+    "title": "Essentia Quickflip Double Wall Vacuum Tumbler with Stylish Handle - Arctic White",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-essentia-quickflip-double-wall-vacuum-tumbler-with-stylish-handle-arctic-white",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_2b3abe84-4ec1-49bb-b86a-bb9b09318d3b.jpg?v=1786101700&width=560",
+    "price": 849
+  },
+  {
+    "handle": "nova-stainless-steel-double-wall-vacuum-water-bottle-silver",
+    "title": "Nova Stainless Steel Double Wall Vacuum Water Bottle - Silver",
+    "category": "Everyday Flasks",
+    "url": "#bottle-nova-stainless-steel-double-wall-vacuum-water-bottle-silver",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_48ad6a5f-977c-482d-96cc-6ea113339cb6.jpg?v=1786273834&width=560",
+    "price": 899
+  },
+  {
+    "handle": "neo-plus-vacuum-bottle-shadow-black",
+    "title": "Neo Plus Vacuum Bottle - Shadow Black",
+    "category": "Everyday Flasks",
+    "url": "#bottle-neo-plus-vacuum-bottle-shadow-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_6127642b-7e45-46a9-b5b5-c23f89ecebfb.jpg?v=1786273535&width=560",
+    "price": 949
+  },
+  {
+    "handle": "oasis-plus-vacuum-bottle-cotton-candy",
+    "title": "Oasis Plus Vacuum Bottle - Cotton Candy",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-plus-vacuum-bottle-cotton-candy",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_8e612642-785c-44b2-9474-f663c0e877a8.jpg?v=1786274012&width=560",
+    "price": 949
+  },
+  {
+    "handle": "aura-plus-vacuum-bottle-shadow-black",
+    "title": "Icelandic Volcano Ash Aura Plus Double Wall Vacuum Bottle - 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-aura-plus-vacuum-bottle-shadow-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/5_473cd783-daf1-4a5e-b2cd-175762da9fc9.jpg?v=1784109431&width=560",
+    "price": 949
+  },
+  {
+    "handle": "halo-plus-vacuum-bottle-purple",
+    "title": "Halo Plus Vacuum Bottle - Twilight Mist",
+    "category": "Everyday Flasks",
+    "url": "#bottle-halo-plus-vacuum-bottle-purple",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_07ea4c23-8f73-425b-9185-c9c58a99c5c5.jpg?v=1786102542&width=560",
+    "price": 949
+  },
+  {
+    "handle": "oasis-plus-vacuum-bottle-shadow-black",
+    "title": "Oasis Plus Vacuum Bottle - Shadow Black",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-plus-vacuum-bottle-shadow-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_9b6e007d-6594-41a1-a11a-e16aea422b67.jpg?v=1786274011&width=560",
+    "price": 949
+  },
+  {
+    "handle": "oasis-plus-vacuum-bottle-arctic-smoke",
+    "title": "Oasis Plus Vacuum Bottle - Arctic Smoke",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-plus-vacuum-bottle-arctic-smoke",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_efb2020c-401d-4a9d-b861-923018d0964e.jpg?v=1786274010&width=560",
+    "price": 949
+  },
+  {
+    "handle": "oasis-plus-vacuum-bottle-emerald-forest",
+    "title": "Oasis Plus Vacuum Bottle - Emerald Forest",
+    "category": "Everyday Flasks",
+    "url": "#bottle-oasis-plus-vacuum-bottle-emerald-forest",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_91eeb7dc-dcd1-483e-b7df-79b63a692f66.jpg?v=1786274011&width=560",
+    "price": 949
+  },
+  {
+    "handle": "aura-plus-vacuum-bottle-emerald-forest",
+    "title": "Amazonian Rainforest Aura Plus Double Wall Vacuum Bottle - 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-aura-plus-vacuum-bottle-emerald-forest",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_1b35305e-7980-4075-bbc6-5897853116db.jpg?v=1784109404&width=560",
+    "price": 949
+  },
+  {
+    "handle": "aura-plus-vacuum-bottle-arctic-smoke",
+    "title": "French Riviera Rock Beach Aura Plus Double Wall Vacuum Bottle - 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-aura-plus-vacuum-bottle-arctic-smoke",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/6_c4926038-ad26-4cb0-af4b-45b0b5048a6a.jpg?v=1784109380&width=560",
+    "price": 949
+  },
+  {
+    "handle": "aura-plus-vacuum-bottle-cotton-candy",
+    "title": "Japan Cherry Blossom Aura Plus Double Wall Vacuum Bottle - 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-aura-plus-vacuum-bottle-cotton-candy",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/4_a68224b6-07f2-4f98-922c-4392c5268514.jpg?v=1784109354&width=560",
+    "price": 949
+  },
+  {
+    "handle": "aura-plus-vacuum-bottle-twilight-mist",
+    "title": "Kashmiri Tulip Garden Aura Plus Double Wall Vacuum Bottle - 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-aura-plus-vacuum-bottle-twilight-mist",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_8800e250-8404-4845-bb10-f1bd4e8cc083.jpg?v=1784109331&width=560",
+    "price": 949
+  },
+  {
+    "handle": "aura-plus-vacuum-bottle-arctic-pearl",
+    "title": "Malibu Beach Aura Plus Double Wall Vacuum Bottle - 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-aura-plus-vacuum-bottle-arctic-pearl",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_490e867b-4d97-48a6-9289-bd8a079cbe62.jpg?v=1784109304&width=560",
+    "price": 949
+  },
+  {
+    "handle": "neo-plus-vacuum-bottle-arctic-smoke",
+    "title": "Neo Plus Vacuum Bottle - Arctic Smoke",
+    "category": "Everyday Flasks",
+    "url": "#bottle-neo-plus-vacuum-bottle-arctic-smoke",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_8c62bb0f-9df9-4650-b4c7-eaf0800e35ad.jpg?v=1786273535&width=560",
+    "price": 949
+  },
+  {
+    "handle": "neo-plus-vacuum-bottle-arctic-pearl",
+    "title": "Neo Plus Vacuum Bottle - Arctic Pearl",
+    "category": "Everyday Flasks",
+    "url": "#bottle-neo-plus-vacuum-bottle-arctic-pearl",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_a43ed4f1-dbbd-411c-be8a-4f0dfe2ea5d8.jpg?v=1786273535&width=560",
+    "price": 949
+  },
+  {
+    "handle": "neo-plus-vacuum-bottle-twilight-mist",
+    "title": "Neo Plus Vacuum Bottle - Twilight Mist",
+    "category": "Everyday Flasks",
+    "url": "#bottle-neo-plus-vacuum-bottle-twilight-mist",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_d2ffecd8-1deb-49fe-98ec-f63f868f7bd1.jpg?v=1786273534&width=560",
+    "price": 949
+  },
+  {
+    "handle": "vibrant-bright-vacuum-bottle-pink",
+    "title": "Vibrant Bright Vacuum Bottle - Pink",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vibrant-bright-vacuum-bottle-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_021100a4-7f62-4589-82e6-ada30f6bc252.jpg?v=1786276809&width=560",
+    "price": 899
+  },
+  {
+    "handle": "halo-plus-vacuum-bottle-black",
+    "title": "Halo Plus Vacuum Bottle - Shadow Black",
+    "category": "Everyday Flasks",
+    "url": "#bottle-halo-plus-vacuum-bottle-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_4f9d1d14-a2a0-4b67-8937-78d6cf970093.jpg?v=1786102542&width=560",
+    "price": 949
+  },
+  {
+    "handle": "halo-plus-vacuum-bottle-emerald-forest",
+    "title": "Halo Plus Vacuum Bottle - Emerald Forest",
+    "category": "Everyday Flasks",
+    "url": "#bottle-halo-plus-vacuum-bottle-emerald-forest",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/2_022810e6-0968-4250-bf40-324cb3b1d1c3.jpg?v=1786102542&width=560",
+    "price": 949
+  },
+  {
+    "handle": "halo-plus-vacuum-bottle-arctic-pearl",
+    "title": "Halo Plus Vacuum Bottle - Arctic Pearl",
+    "category": "Everyday Flasks",
+    "url": "#bottle-halo-plus-vacuum-bottle-arctic-pearl",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/3_4c7ebbb8-e0be-4758-a209-601bdde68299.jpg?v=1786102542&width=560",
+    "price": 949
+  },
+  {
+    "handle": "vibrant-bright-vacuum-bottle-blue",
+    "title": "Vibrant Bright Vacuum Bottle - Blue",
+    "category": "Everyday Flasks",
+    "url": "#bottle-vibrant-bright-vacuum-bottle-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1_87437f55-7e61-48c4-b3b7-b1da97012246.jpg?v=1786276813&width=560",
+    "price": 899
+  },
+  {
+    "handle": "terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip",
+    "title": "Terra Stainless Steel Vaccum Insulated Water Bottle with Rubber Grip",
+    "category": "Gym & Sport",
+    "url": "#bottle-terra-stainless-steel-vaccum-insulated-water-bottle-with-rubber-grip",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/magnific_give-me-thid-1-bottle-ima_fFINRHRCDY.jpg?v=1786276021&width=560",
+    "price": 999
+  },
+  {
+    "handle": "mini-130-vacuum-flask-blue",
+    "title": "MINI 130 Vacuum Flask - World's Smallest Vacuum Flask - Baby Blue",
+    "category": "Mini & Pocket",
+    "url": "#bottle-mini-130-vacuum-flask-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/0003.jpg?v=1789711316&width=560",
+    "price": 599
+  },
+  {
+    "handle": "mojo-hot-cold-220-ml-mini-vacuum-bottle-silver",
+    "title": "India's Most Smallest - Mojo Hot & Cold 180 ML Mini Vacuum Bottle - Silver",
+    "category": "Mini & Pocket",
+    "url": "#bottle-mojo-hot-cold-220-ml-mini-vacuum-bottle-silver",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ChatGPT_Image_Sep_11_2026_10_33_46_AM.png?v=1789103631&width=560",
+    "price": 599
+  },
+  {
+    "handle": "indias-most-smallest-mojo-hot-cold-180-ml-mini-vacuum-bottle-black",
+    "title": "India's Most Smallest - Mojo Hot & Cold 180 ML Mini Vacuum Bottle - Black",
+    "category": "Mini & Pocket",
+    "url": "#bottle-indias-most-smallest-mojo-hot-cold-180-ml-mini-vacuum-bottle-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/magnific_give-me-this-same-to-same_UPRgIQ3wny.png?v=1788957329&width=560",
+    "price": 599
+  },
+  {
+    "handle": "saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-black",
+    "title": "Saffron Double Wall Vacuum Flask Bottle - Hot Beverages Upto 6+ Hours (Black)",
+    "category": "Everyday Flasks",
+    "url": "#bottle-saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/Untitled-1_31d5ed9c-f705-4b3a-8c4d-6bf27a850b77.jpg?v=1786098315&width=560",
+    "price": 899
+  },
+  {
+    "handle": "saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-mint",
+    "title": "Saffron Double Wall Vacuum Flask Bottle - Hot Beverages Upto 6+ Hours (Mint)",
+    "category": "Everyday Flasks",
+    "url": "#bottle-saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-mint",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ChatGPT_Image_Jul_3_2026_04_25_33_PM.png?v=1786098316&width=560",
+    "price": 899
+  },
+  {
+    "handle": "saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-orange",
+    "title": "Saffron Double Wall Vacuum Flask Bottle - Hot Beverages Upto 6+ Hours (Orange)",
+    "category": "Everyday Flasks",
+    "url": "#bottle-saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-orange",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ChatGPT_Image_Jul_3_2026_04_34_20_PM.png?v=1786098316&width=560",
+    "price": 899
+  },
+  {
+    "handle": "saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-pink",
+    "title": "Saffron Double Wall Vacuum Flask Bottle - Hot Beverages Upto 6+ Hours (Pink)",
+    "category": "Everyday Flasks",
+    "url": "#bottle-saffron-double-wall-vacuum-750ml-flask-bottle-hot-beverages-upto-6-hours-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/Untitled-1-Recovered.jpg?v=1786098315&width=560",
+    "price": 899
+  },
+  {
+    "handle": "spark-pink-purple",
+    "title": "Spark Pink & Purple 1000ML Double Wall Vacuum Bottle - Hot Upto 6 Hrs & Cold Upto 12 Hrs",
+    "category": "Everyday Flasks",
+    "url": "#bottle-spark-pink-purple",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/1st_image.png?v=1782973236&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "chillmate-vacuum-tumbler-sunset-sorbet",
+    "title": "ChillMate 1200 ML Vacuum Tumbler - Sunset Sorbet",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-chillmate-vacuum-tumbler-sunset-sorbet",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/02_14.png?v=1786702562&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "chillmate-vacuum-tumbler-coastal-breeze",
+    "title": "ChillMate 1200 ML Vacuum Tumbler - Coastal Breeze",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-chillmate-vacuum-tumbler-coastal-breeze",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/01_ba979d76-e7fb-4100-9f2a-f26b53fa9a59.png?v=1786702562&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "chillmate-vacuum-tumbler-polar-tide",
+    "title": "ChillMate 1200 ML Vacuum Tumbler - Polar Tide",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-chillmate-vacuum-tumbler-polar-tide",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/05_e6e06acd-77ec-4dee-a809-752378727bf3.png?v=1786702562&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "chillmate-vacuum-tumbler-shadow-graphite",
+    "title": "ChillMate 1200 ML Vacuum Tumbler - Shadow Graphite",
+    "category": "Tumblers & Mugs",
+    "url": "#bottle-chillmate-vacuum-tumbler-shadow-graphite",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/03_2.png?v=1786702562&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "hydromax-vaccum-kettle1000ml-sage-green",
+    "title": "Hydromax Vaccum Kettle 1000 ML Capacity - Sage Green",
+    "category": "Gym & Sport",
+    "url": "#bottle-hydromax-vaccum-kettle1000ml-sage-green",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/01_498e0904-1ed7-4297-b145-b38e04b0a96b.png?v=1795435141&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "angel-vacuum-flask-black",
+    "title": "Angel Pocket Size Vacuum Flask – Black",
+    "category": "Mini & Pocket",
+    "url": "#bottle-angel-vacuum-flask-black",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/02_3fd4efac-469c-4ea5-8b5d-ab6c87df4dad.jpg?v=1786961531&width=560",
+    "price": 599
+  },
+  {
+    "handle": "hydromax-vaccum-kettle1000ml-soft-yellow",
+    "title": "Hydromax Vaccum Kettle 1000 ML Capacity - Soft Yellow",
+    "category": "Gym & Sport",
+    "url": "#bottle-hydromax-vaccum-kettle1000ml-soft-yellow",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/01_3ea64c6b-5527-4c83-b386-f9d58243f24d.png?v=1795435114&width=560",
+    "price": 1199
+  },
+  {
+    "handle": "angel-vacuum-flask-grey",
+    "title": "Angel Pocket Size Vacuum Flask – Grey",
+    "category": "Mini & Pocket",
+    "url": "#bottle-angel-vacuum-flask-grey",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/02_d696a34a-6ddf-4097-91d3-5783f79e3a5d.jpg?v=1786961636&width=560",
+    "price": 599
+  },
+  {
+    "handle": "angel-vacuum-flask-pink",
+    "title": "Angel Pocket Size Vacuum Flask – Pink",
+    "category": "Mini & Pocket",
+    "url": "#bottle-angel-vacuum-flask-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/02_5a4f5c3c-455d-4d6f-8bf8-bf1dc47e8c2c.jpg?v=1786961778&width=560",
+    "price": 599
+  },
+  {
+    "handle": "splash-amazonian-rainforest-uv-printed-vacuum-bottle",
+    "title": "Splash Amazonian Rainforest UV Printed Vacuum Bottle | 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-splash-amazonian-rainforest-uv-printed-vacuum-bottle",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ChatGPT_Image_Aug_27_2026_07_20_45_PM.png?v=1787922897&width=560",
+    "price": 899
+  },
+  {
+    "handle": "splash-malibu-beach-uv-printed-vacuum-bottle",
+    "title": "Splash Malibu Beach UV Printed Vacuum Bottle | 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-splash-malibu-beach-uv-printed-vacuum-bottle",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ChatGPT_Image_Aug_28_2026_06_45_22_PM.png?v=1787922955&width=560",
+    "price": 899
+  },
+  {
+    "handle": "splash-japan-cherry-blossom-uv-printed-vacuum-bottle",
+    "title": "Splash Japan Cherry Blossom UV Printed Vacuum Bottle | 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-splash-japan-cherry-blossom-uv-printed-vacuum-bottle",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ChatGPT_Image_Aug_28_2026_06_46_15_PM.png?v=1787922989&width=560",
+    "price": 899
+  },
+  {
+    "handle": "ample-pocket-size-mini-vacuum-flask-white",
+    "title": "Ample Pocket Size Mini Vacuum Flask - White",
+    "category": "Mini & Pocket",
+    "url": "#bottle-ample-pocket-size-mini-vacuum-flask-white",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/WhatsApp_Image_2026-10-22_at_5.33.03_PM.jpg?v=1792671023&width=560",
+    "price": 599
+  },
+  {
+    "handle": "ample-pocket-size-mini-vacuum-flask-hot-pink",
+    "title": "Ample Pocket Size Mini Vacuum Flask - Hot Pink",
+    "category": "Mini & Pocket",
+    "url": "#bottle-ample-pocket-size-mini-vacuum-flask-hot-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/WhatsApp_Image_2026-10-22_at_5.32.31_PM_3.jpg?v=1792671104&width=560",
+    "price": 599
+  },
+  {
+    "handle": "splash-french-riviera-escape-uv-printed-vacuum-bottle-6-hours-hot-12-hours-cold",
+    "title": "Splash French Riviera Escape UV Printed Vacuum Bottle | 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-splash-french-riviera-escape-uv-printed-vacuum-bottle-6-hours-hot-12-hours-cold",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/03_5.png?v=1790682540&width=560",
+    "price": 899
+  },
+  {
+    "handle": "splash-kashmir-s-tulip-garden-uv-printed-vacuum-bottle-6-hours-hot-12-hours-cold",
+    "title": "Splash Kashmir’s Tulip Garden UV Printed Vacuum Bottle | 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-splash-kashmir-s-tulip-garden-uv-printed-vacuum-bottle-6-hours-hot-12-hours-cold",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/01_1.png?v=1790682541&width=560",
+    "price": 899
+  },
+  {
+    "handle": "splash-antarctic-penguin-shores-garden-uv-printed-vacuum-bottle-6-hours-hot-12-hours-cold",
+    "title": "Splash Antarctic Penguin Shores Garden UV Printed Vacuum Bottle | 6 Hours Hot & 12 Hours Cold",
+    "category": "Printed & Graphic",
+    "url": "#bottle-splash-antarctic-penguin-shores-garden-uv-printed-vacuum-bottle-6-hours-hot-12-hours-cold",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/02_19.png?v=1790682541&width=560",
+    "price": 899
+  },
+  {
+    "handle": "click-vaccum-flask-300ml-pink",
+    "title": "Click Pocket Size Vaccum Flask 300ML - Baby Pink",
+    "category": "Mini & Pocket",
+    "url": "#bottle-click-vaccum-flask-300ml-pink",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ClickPink1.jpg?v=1793098912&width=560",
+    "price": 699
+  },
+  {
+    "handle": "click-vaccum-flask-300ml-baby-blue",
+    "title": "Click Pocket Size Vaccum Flask 300ML - Baby Blue",
+    "category": "Mini & Pocket",
+    "url": "#bottle-click-vaccum-flask-300ml-baby-blue",
+    "image": "https://cdn.shopify.com/s/files/1/0739/9515/7811/files/ClickBlue1.jpg?v=1793098379&width=560",
+    "price": 699
+  }
+]

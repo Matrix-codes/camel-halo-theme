@@ -1,0 +1,174 @@
+<footer class="camel-footer" data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-footer__grid">
+      <div class="camel-footer__brand">
+        <span class="camel-footer__wordmark">{{ section.settings.wordmark | default: 'CAMEL' | escape }}</span>
+        {%- if section.settings.brand_summary != blank -%}
+          <p class="camel-footer__copy">{{ section.settings.brand_summary | escape }}</p>
+        {%- endif -%}
+
+        {%- if section.settings.show_newsletter -%}
+          {%- form 'customer', id: 'CamelFooterNewsletter', class: 'camel-newsletter' -%}
+            <input type="hidden" name="contact[tags]" value="newsletter">
+            <label for="CamelNewsletterEmail-{{ section.id }}" class="visually-hidden">
+              {{ 'sections.footer.newsletter_placeholder' | t }}
+            </label>
+            <div class="camel-newsletter__form">
+              <input
+                id="CamelNewsletterEmail-{{ section.id }}"
+                class="camel-newsletter__input"
+                type="email"
+                name="contact[email]"
+                value="{{ form.email }}"
+                aria-required="true"
+                autocorrect="off"
+                autocapitalize="off"
+                autocomplete="email"
+                placeholder="{{ section.settings.newsletter_placeholder | default: 'Email address' | escape }}"
+                required
+              >
+              <button type="submit" class="camel-btn-outline">
+                {{ section.settings.newsletter_button | default: 'Subscribe' | escape }}
+              </button>
+            </div>
+            {%- if form.posted_successfully? -%}
+              <p class="camel-newsletter__status" role="status">
+                {{ 'sections.footer.newsletter_success' | t }}
+              </p>
+            {%- elsif form.errors -%}
+              <p class="camel-newsletter__status" role="alert">
+                {{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}
+              </p>
+            {%- endif -%}
+          {%- endform -%}
+        {%- endif -%}
+      </div>
+
+      <div>
+        <h3 class="camel-footer__col-title">{{ section.settings.col_1_heading | default: 'Explore' | escape }}</h3>
+        <ul class="camel-footer__list">
+          {%- if section.settings.menu_1 != blank -%}
+            {%- for link in section.settings.menu_1.links -%}
+              <li><a href="{{ link.url }}" class="camel-footer__link">{{ link.title | escape }}</a></li>
+            {%- endfor -%}
+          {%- else -%}
+            <li><a href="{{ routes.all_products_collection_url }}" class="camel-footer__link">Shop All Flasks</a></li>
+            <li><a href="#hot-proof" class="camel-footer__link">24-Hour Thermal Test</a></li>
+            <li><a href="{{ routes.cart_url }}" class="camel-footer__link">Cart</a></li>
+          {%- endif -%}
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="camel-footer__col-title">{{ section.settings.col_2_heading | default: 'Policies' | escape }}</h3>
+        <ul class="camel-footer__list">
+          {%- if section.settings.menu_2 != blank -%}
+            {%- for link in section.settings.menu_2.links -%}
+              <li><a href="{{ link.url }}" class="camel-footer__link">{{ link.title | escape }}</a></li>
+            {%- endfor -%}
+          {%- elsif shop.policies.size > 0 -%}
+            {%- for policy in shop.policies -%}
+              {%- if policy != blank -%}
+                <li><a href="{{ policy.url }}" class="camel-footer__link">{{ policy.title | escape }}</a></li>
+              {%- endif -%}
+            {%- endfor -%}
+          {%- else -%}
+            <li><a href="/policies/privacy-policy" class="camel-footer__link">Privacy Policy</a></li>
+            <li><a href="/policies/refund-policy" class="camel-footer__link">Warranty &amp; Returns</a></li>
+            <li><a href="/policies/shipping-policy" class="camel-footer__link">Shipping Policy</a></li>
+            <li><a href="/policies/terms-of-service" class="camel-footer__link">Terms of Service</a></li>
+          {%- endif -%}
+        </ul>
+      </div>
+    </div>
+
+    <div class="camel-footer__bottom">
+      <span>&copy; {{ 'now' | date: '%Y' }} {{ shop.name | default: 'Camel' | escape }}. All rights reserved.</span>
+
+      {%- if section.settings.show_bottom_policies and shop.policies.size > 0 -%}
+        <div class="camel-footer__policies">
+          {%- for policy in shop.policies -%}
+            {%- if policy != blank -%}
+              <a href="{{ policy.url }}" class="camel-footer__link">{{ policy.title | escape }}</a>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Camel Footer",
+  "class": "camel-footer-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "wordmark",
+      "label": "Footer Wordmark",
+      "default": "CAMEL"
+    },
+    {
+      "type": "textarea",
+      "id": "brand_summary",
+      "label": "Brand Summary",
+      "default": "Vacuum-insulated 304 stainless steel flasks engineered for daily carry and quiet durability."
+    },
+    {
+      "type": "header",
+      "content": "Newsletter"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_newsletter",
+      "label": "Show newsletter signup",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "newsletter_placeholder",
+      "label": "Email Placeholder",
+      "default": "Enter your email"
+    },
+    {
+      "type": "text",
+      "id": "newsletter_button",
+      "label": "Submit Button Label",
+      "default": "Subscribe"
+    },
+    {
+      "type": "header",
+      "content": "Navigation Columns"
+    },
+    {
+      "type": "text",
+      "id": "col_1_heading",
+      "label": "Column 1 Heading",
+      "default": "Explore"
+    },
+    {
+      "type": "link_list",
+      "id": "menu_1",
+      "label": "Column 1 Menu"
+    },
+    {
+      "type": "text",
+      "id": "col_2_heading",
+      "label": "Column 2 Heading",
+      "default": "Policies"
+    },
+    {
+      "type": "link_list",
+      "id": "menu_2",
+      "label": "Column 2 Menu (defaults to Store Policies)"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_bottom_policies",
+      "label": "Repeat store policy links in bottom bar",
+      "default": false
+    }
+  ]
+}
+{% endschema %}

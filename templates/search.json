@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "camel-main-search",
+      "settings": {
+        "heading": "Search Camel"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

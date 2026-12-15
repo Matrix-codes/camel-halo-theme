@@ -1,0 +1,124 @@
+<section id="hot-proof" class="camel-proof" data-hot-proof data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-proof__card">
+      <div class="camel-section-head">
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="camel-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h2 class="camel-section-title">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.subtitle != blank -%}
+          <p class="camel-section-subtitle">{{ section.settings.subtitle | escape }}</p>
+        {%- endif -%}
+      </div>
+
+      <div class="camel-proof__track-wrap">
+        <div class="camel-proof__track" aria-hidden="true">
+          <div class="camel-proof__fill"></div>
+        </div>
+
+        <div class="camel-proof__milestones">
+          {%- for block in section.blocks -%}
+            <div
+              class="camel-proof__step"
+              style="--step-index: {{ forloop.index0 }};"
+              {{ block.shopify_attributes }}
+            >
+              <span class="camel-proof__time">{{ block.settings.time_label | escape }}</span>
+              <span class="camel-proof__temp">{{ block.settings.temp_value | escape }}</span>
+              {%- if block.settings.note != blank -%}
+                <span class="camel-proof__note">{{ block.settings.note | escape }}</span>
+              {%- endif -%}
+            </div>
+          {%- endfor -%}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Hot Proof",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Thermal Retention Test"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Verified 24-hour heat retention."
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Measured with 95°C boiling water at 22°C ambient room temperature."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "milestone",
+      "name": "Timeline Milestone",
+      "limit": 3,
+      "settings": [
+        {
+          "type": "text",
+          "id": "time_label",
+          "label": "Time Label",
+          "default": "0 hr"
+        },
+        {
+          "type": "text",
+          "id": "temp_value",
+          "label": "Temperature Readout",
+          "default": "95°C"
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "Caption",
+          "default": "Freshly poured & sealed"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Camel Hot Proof",
+      "blocks": [
+        {
+          "type": "milestone",
+          "settings": {
+            "time_label": "0 hr",
+            "temp_value": "95°C",
+            "note": "Freshly poured & sealed"
+          }
+        },
+        {
+          "type": "milestone",
+          "settings": {
+            "time_label": "12 hr",
+            "temp_value": "82°C",
+            "note": "Still steaming for tea & coffee"
+          }
+        },
+        {
+          "type": "milestone",
+          "settings": {
+            "time_label": "24 hr",
+            "temp_value": "71°C",
+            "note": "Piping hot the next morning"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,169 @@
+<section
+  id="camel-bottles"
+  class="camel-catalog"
+  data-bottle-catalog
+  data-catalog-url="{{ 'camel-bottles.json' | asset_url }}"
+  data-page-size="{{ section.settings.initial_count | default: 24 }}"
+  data-link-base="{{ section.settings.product_link_mode | default: 'external' }}"
+  data-section-id="{{ section.id }}"
+>
+  <div class="camel-container">
+    <div class="camel-catalog__top">
+      <div class="camel-section-head">
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="camel-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+        {%- endif -%}
+        {%- if section.settings.heading != blank -%}
+          <h2 class="camel-section-title">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.subtitle != blank -%}
+          <p class="camel-section-subtitle">{{ section.settings.subtitle | escape }}</p>
+        {%- endif -%}
+      </div>
+
+      <div class="camel-catalog__search-wrap">
+        <label for="CamelCatalogSearch-{{ section.id }}" class="visually-hidden">Search Camel bottles</label>
+        <input
+          id="CamelCatalogSearch-{{ section.id }}"
+          type="search"
+          class="camel-catalog__search"
+          placeholder="{{ section.settings.search_placeholder | default: 'Search bottles (e.g. Halo, MagSnap, Luxura)...' | escape }}"
+          data-catalog-search
+        >
+      </div>
+    </div>
+
+    <div class="camel-catalog__toolbar">
+      <div class="camel-catalog__tabs" role="tablist" aria-label="Bottle categories" data-catalog-tabs>
+        <button type="button" class="camel-catalog__tab is-active" data-category="All" aria-selected="true">
+          All Bottles
+        </button>
+        <button type="button" class="camel-catalog__tab" data-category="Everyday Flasks" aria-selected="false">
+          Everyday Flasks
+        </button>
+        <button type="button" class="camel-catalog__tab" data-category="Gym & Sport" aria-selected="false">
+          Gym &amp; Sport
+        </button>
+        <button type="button" class="camel-catalog__tab" data-category="Tumblers & Mugs" aria-selected="false">
+          Tumblers &amp; Mugs
+        </button>
+        <button type="button" class="camel-catalog__tab" data-category="Mini & Pocket" aria-selected="false">
+          Mini &amp; Pocket
+        </button>
+        <button type="button" class="camel-catalog__tab" data-category="Printed & Graphic" aria-selected="false">
+          Printed &amp; Graphic
+        </button>
+        <button type="button" class="camel-catalog__tab" data-category="Kids" aria-selected="false">
+          Kids
+        </button>
+      </div>
+
+      <span class="camel-catalog__count" data-catalog-count aria-live="polite"></span>
+    </div>
+
+    <div class="camel-catalog__grid" data-catalog-grid>
+      {%- if section.settings.collection != blank -%}
+        {%- for product in section.settings.collection.products limit: 24 -%}
+          <article class="camel-bottle-card">
+            <div class="camel-bottle-card__media">
+              {%- if product.featured_image != blank -%}
+                <img
+                  class="camel-bottle-card__img"
+                  src="{{ product.featured_image | image_url: width: 560, format: 'webp' }}"
+                  alt="{{ product.title | escape }}"
+                  width="560"
+                  height="560"
+                  loading="lazy"
+                  decoding="async"
+                >
+              {%- endif -%}
+            </div>
+            <div class="camel-bottle-card__body">
+              <div>
+                <span class="camel-bottle-card__cat">{{ product.type | default: 'Vacuum Flask' | escape }}</span>
+                <h3 class="camel-bottle-card__title">{{ product.title | escape }}</h3>
+              </div>
+              <div class="camel-bottle-card__foot">
+                <span class="camel-bottle-card__price">{{ product.price | money }}</span>
+                <a href="{{ product.url }}" class="camel-bottle-card__link">
+                  <span>View bottle →</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        {%- endfor -%}
+      {%- endif -%}
+    </div>
+
+    <div class="camel-catalog__footer" data-catalog-footer hidden>
+      <button type="button" class="camel-btn-outline" data-catalog-more>
+        Show more bottles
+      </button>
+      <button type="button" class="camel-btn-outline" data-catalog-all>
+        Show all bottles
+      </button>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Bottle Catalog",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "camelflasks.in Lineup"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "All Camel bottles"
+    },
+    {
+      "type": "text",
+      "id": "subtitle",
+      "label": "Subtitle",
+      "default": "Every vacuum flask, sport bottle, tumbler, and pocket mini from the Camel collection."
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Shopify Collection (optional override)"
+    },
+    {
+      "type": "select",
+      "id": "product_link_mode",
+      "label": "Card Click Behavior",
+      "options": [
+        { "value": "modal", "label": "In-page bottle quick-view modal" },
+        { "value": "store", "label": "Local /products/handle URL" }
+      ],
+      "default": "modal"
+    },
+    {
+      "type": "range",
+      "id": "initial_count",
+      "min": 8,
+      "max": 48,
+      "step": 4,
+      "label": "Bottles per batch",
+      "default": 24
+    },
+    {
+      "type": "text",
+      "id": "search_placeholder",
+      "label": "Search Input Placeholder",
+      "default": "Search bottles (e.g. Halo, MagSnap, Luxura)..."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Camel Bottle Catalog"
+    }
+  ]
+}
+{% endschema %}

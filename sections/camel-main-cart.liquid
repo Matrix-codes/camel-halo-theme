@@ -1,0 +1,81 @@
+<section class="camel-page-section" data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-section-head">
+      <span class="camel-eyebrow">Bag</span>
+      <h1 class="camel-section-title">{{ section.settings.heading | default: 'Your Cart' | escape }}</h1>
+    </div>
+
+    {%- if cart.item_count > 0 -%}
+      <form action="{{ routes.cart_url }}" method="post" novalidate class="camel-cart-page">
+        <div class="camel-cart-page__items">
+          {%- for item in cart.items -%}
+            <div class="camel-cart-item">
+              {%- if item.image != blank -%}
+                <img
+                  class="camel-cart-item__img"
+                  src="{{ item.image | image_url: width: 160, format: 'webp' }}"
+                  alt="{{ item.title | escape }}"
+                  width="64"
+                  height="64"
+                  loading="lazy"
+                >
+              {%- endif -%}
+              <div class="camel-cart-item__meta">
+                <div class="camel-cart-item__top">
+                  <div>
+                    <a href="{{ item.url }}" class="camel-cart-item__title">{{ item.product.title | escape }}</a>
+                    {%- unless item.product.has_only_default_variant -%}
+                      <div class="camel-cart-item__size">{{ item.variant.title | escape }}</div>
+                    {%- endunless -%}
+                  </div>
+                  <span class="camel-cart-item__price">{{ item.final_line_price | money }}</span>
+                </div>
+                <div class="camel-cart-item__row">
+                  <input
+                    type="number"
+                    name="updates[]"
+                    value="{{ item.quantity }}"
+                    min="0"
+                    aria-label="Quantity for {{ item.title | escape }}"
+                    class="camel-catalog__search camel-pdp__qty-input"
+                  >
+                  <a href="{{ item.url_to_remove }}" class="camel-cart-item__remove">Remove</a>
+                </div>
+              </div>
+            </div>
+          {%- endfor -%}
+        </div>
+
+        <div class="camel-cart-page__summary">
+          <div class="camel-drawer__summary-row camel-drawer__summary-row--total">
+            <span>Subtotal</span>
+            <span>{{ cart.total_price | money }}</span>
+          </div>
+          <button type="submit" name="update" class="camel-btn-outline">Update Cart</button>
+          <button type="submit" name="checkout" class="camel-btn-primary">Buy Now / Checkout</button>
+        </div>
+      </form>
+    {%- else -%}
+      <div class="camel-drawer__empty">
+        <p>Your cart is currently empty.</p>
+        <p style="margin-top:16px;">
+          <a href="{{ routes.all_products_collection_url }}" class="camel-btn-primary">Browse Flasks</a>
+        </p>
+      </div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Cart Page",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Your Cart"
+    }
+  ]
+}
+{% endschema %}

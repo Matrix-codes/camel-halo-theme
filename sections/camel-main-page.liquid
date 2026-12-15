@@ -1,0 +1,15 @@
+<section class="camel-page-section" data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-section-head">
+      <h1 class="camel-section-title">{{ page.title | escape }}</h1>
+    </div>
+    <div class="camel-rte">{{ page.content }}</div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Page Content",
+  "settings": []
+}
+{% endschema %}

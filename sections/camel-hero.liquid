@@ -1,0 +1,414 @@
+{%- liquid
+  assign overlay_opacity = section.settings.overlay_opacity | default: 84 | divided_by: 100.0
+  assign poster_img = section.settings.poster_image
+  if poster_img == blank and section.settings.bg_video != blank
+    assign poster_img = section.settings.bg_video.preview_image
+  endif
+  assign is_scroll_seq = false
+  if section.settings.explode_mode == 'scroll_sequence' or section.settings.explode_mode == blank
+    assign is_scroll_seq = true
+  endif
+-%}
+
+{%- if is_scroll_seq -%}
+<div
+  class="camel-hero-track"
+  data-hero-scroll-track
+  style="--hero-scroll-runway: {{ section.settings.scroll_runway | default: 1000 }}px;"
+>
+{%- endif -%}
+
+<section
+  id="camel-hero-{{ section.id }}"
+  class="camel-hero{% if is_scroll_seq %} camel-hero--sticky{% endif %}"
+  style="--hero-overlay-opacity: {{ overlay_opacity }};"
+>
+  <div class="camel-hero__media" aria-hidden="true">
+    {%- if poster_img != blank -%}
+      <img
+        class="camel-hero__poster"
+        src="{{ poster_img | image_url: width: 1600, format: 'webp' }}"
+        alt=""
+        width="1600"
+        height="{{ 1600 | divided_by: poster_img.aspect_ratio | round }}"
+        loading="lazy"
+        decoding="async"
+      >
+    {%- endif -%}
+
+    {%- if section.settings.bg_video != blank -%}
+      <video
+        class="camel-hero__video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        {% if poster_img != blank %}
+          poster="{{ poster_img | image_url: width: 1600, format: 'webp' }}"
+        {% endif %}
+      >
+        {%- for source in section.settings.bg_video.sources -%}
+          <source src="{{ source.url }}" type="{{ source.mime_type }}">
+        {%- endfor -%}
+      </video>
+    {%- endif -%}
+
+    <div class="camel-hero__overlay"></div>
+  </div>
+
+  <div class="camel-container camel-hero__grid">
+    <div class="camel-hero__content">
+      {%- if section.settings.eyebrow != blank -%}
+        <span class="camel-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+      {%- endif -%}
+
+      {%- if section.settings.heading != blank -%}
+        <div
+          class="camel-hero__heading-wrap"
+          data-camel-split-text
+          data-text="{{ section.settings.heading | escape }}"
+          data-class="camel-hero__heading"
+        >
+          <h1 class="camel-hero__heading">{{ section.settings.heading | escape }}</h1>
+        </div>
+        <script src="{{ 'camel-hero-splittext.js' | asset_url }}" defer="defer"></script>
+      {%- endif -%}
+
+      {%- if section.settings.subtext != blank -%}
+        <p class="camel-hero__subtext">{{ section.settings.subtext | escape }}</p>
+      {%- endif -%}
+
+      {%- if section.settings.cta_label != blank or section.settings.secondary_label != blank -%}
+        <div class="camel-hero__actions">
+          {%- if section.settings.cta_label != blank -%}
+            <a
+              href="{{ section.settings.cta_url | default: '#camel-bottles' }}"
+              class="camel-btn-primary"
+            >
+              <span>{{ section.settings.cta_label | escape }}</span>
+              {% render 'tabler-icon', name: 'arrow-right', size: 16 %}
+            </a>
+          {%- endif -%}
+          {%- if section.settings.secondary_label != blank -%}
+            <a
+              href="{{ section.settings.secondary_url | default: '#manifesto' }}"
+              class="camel-btn-outline"
+            >
+              {{ section.settings.secondary_label | escape }}
+            </a>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+
+    <div class="camel-hero__visual">
+      {%- if is_scroll_seq -%}
+        <div
+          class="camel-seq-explode"
+          data-seq-explode
+          data-total-frames="241"
+          data-cols="10"
+          data-rows="5"
+          data-frame-w="360"
+          data-frame-h="640"
+          data-sprites='["{{ 'camel-hero-sprite-1.jpg' | asset_url }}","{{ 'camel-hero-sprite-2.jpg' | asset_url }}","{{ 'camel-hero-sprite-3.jpg' | asset_url }}","{{ 'camel-hero-sprite-4.jpg' | asset_url }}","{{ 'camel-hero-sprite-5.jpg' | asset_url }}"]'
+        >
+          <div class="camel-seq-explode__stage">
+            <div class="camel-seq-explode__frame">
+              <img
+                class="camel-seq-explode__poster"
+                src="{{ 'camel-hero-frame-001.jpg' | asset_url }}"
+                alt="{{ section.settings.heading | escape }}"
+                width="360"
+                height="640"
+                decoding="async"
+              >
+              <canvas
+                class="camel-seq-explode__canvas"
+                width="360"
+                height="640"
+                aria-hidden="true"
+                data-seq-canvas
+              ></canvas>
+
+              <div class="camel-seq-explode__progress" aria-hidden="true">
+                <div class="camel-seq-explode__progress-bar"></div>
+              </div>
+            </div>
+
+            <div class="camel-video-explode__callouts" aria-hidden="true">
+              {%- assign callout_idx = 0 -%}
+              {%- for block in section.blocks -%}
+                {%- if block.type == 'part' and block.settings.label != blank -%}
+                  {%- assign default_anchor = callout_idx | times: 14 | plus: 15 -%}
+                  {%- assign anchor_y = block.settings.anchor_y | default: default_anchor -%}
+                  <div
+                    class="camel-video-explode__callout"
+                    style="--layer-index: {{ callout_idx }}; --anchor-y: {{ anchor_y }}%;"
+                    {{ block.shopify_attributes }}
+                  >
+                    <span class="camel-explode__dot"></span>
+                    <span class="camel-explode__line"></span>
+                    <span class="camel-explode__meta">
+                      <span class="camel-explode__label">{{ block.settings.label | escape }}</span>
+                      {%- if block.settings.description != blank -%}
+                        <span class="camel-explode__desc">{{ block.settings.description | escape }}</span>
+                      {%- endif -%}
+                    </span>
+                  </div>
+                  {%- assign callout_idx = callout_idx | plus: 1 -%}
+                {%- endif -%}
+              {%- endfor -%}
+            </div>
+          </div>
+
+          {%- if section.settings.show_explode_hint -%}
+            <p class="camel-explode__hint">
+              {%- if section.settings.explode_hint != blank -%}
+                {{ section.settings.explode_hint | escape }}
+              {%- else -%}
+                {{ 'sections.bottle_explode.tap_hint' | t }}
+              {%- endif -%}
+            </p>
+          {%- endif -%}
+        </div>
+      {%- else -%}
+        {% render 'bottle-explode',
+          blocks: section.blocks,
+          fallback_image: section.settings.fallback_bottle_image,
+          fallback_alt: section.settings.heading,
+          gap: section.settings.explode_gap,
+          compact: false,
+          show_hint: section.settings.show_explode_hint,
+          hint_text: section.settings.explode_hint
+        %}
+      {%- endif -%}
+      <div class="camel-hero__podium" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+{%- if is_scroll_seq -%}
+</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Camel Hero",
+  "tag": "div",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Left Column Copy"
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow Text",
+      "default": "304 Stainless Steel · Vacuum Insulated"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Built to hold temperature, quiet by design."
+    },
+    {
+      "type": "textarea",
+      "id": "subtext",
+      "label": "Subtext",
+      "default": "Six precision-fitted layers in food-grade stainless steel. Keeps water piping hot for 24 hours or ice-cold through the workday."
+    },
+    {
+      "type": "text",
+      "id": "cta_label",
+      "label": "Primary Button Label",
+      "default": "Shop the Flask"
+    },
+    {
+      "type": "url",
+      "id": "cta_url",
+      "label": "Primary Button Link"
+    },
+    {
+      "type": "text",
+      "id": "secondary_label",
+      "label": "Secondary Link Label",
+      "default": "Read Manifesto"
+    },
+    {
+      "type": "url",
+      "id": "secondary_url",
+      "label": "Secondary Link URL"
+    },
+    {
+      "type": "header",
+      "content": "Background Video & Poster"
+    },
+    {
+      "type": "video",
+      "id": "bg_video",
+      "label": "Background Video (desktop only)"
+    },
+    {
+      "type": "image_picker",
+      "id": "poster_image",
+      "label": "Poster Image (shown on mobile & video fallback)"
+    },
+    {
+      "type": "range",
+      "id": "overlay_opacity",
+      "min": 40,
+      "max": 95,
+      "step": 5,
+      "unit": "%",
+      "label": "Light Cream Overlay Opacity",
+      "default": 85
+    },
+    {
+      "type": "header",
+      "content": "Bottle Explode Component"
+    },
+    {
+      "type": "select",
+      "id": "explode_mode",
+      "label": "Hero Bottle Mode",
+      "options": [
+        { "value": "scroll_sequence", "label": "Scroll Frame Sequence (241 frames)" },
+        { "value": "layers", "label": "6-Layer PNG/WebP Hover Stack" }
+      ],
+      "default": "scroll_sequence"
+    },
+    {
+      "type": "range",
+      "id": "scroll_runway",
+      "min": 500,
+      "max": 1800,
+      "step": 100,
+      "unit": "px",
+      "label": "Scroll Disassembly Runway",
+      "default": 1000,
+      "info": "Extra sticky scroll distance while the flask separates and reassembles."
+    },
+    {
+      "type": "image_picker",
+      "id": "fallback_bottle_image",
+      "label": "Fallback Bottle Image (used in Layer Stack mode when no layers added)"
+    },
+    {
+      "type": "range",
+      "id": "explode_gap",
+      "min": 8,
+      "max": 36,
+      "step": 2,
+      "unit": "px",
+      "label": "Layer Separation Distance (--gap)",
+      "default": 18
+    },
+    {
+      "type": "checkbox",
+      "id": "show_explode_hint",
+      "label": "Show interaction hint below bottle",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "explode_hint",
+      "label": "Hint Text",
+      "default": "Scroll down to separate layers · Scroll up to reassemble"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "part",
+      "name": "Bottle Part Layer",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Part Layer Image (same canvas size)"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Part Label",
+          "default": "Insulated Steel Cap"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "label": "Short Description",
+          "default": "Leakproof quarter-turn thread"
+        },
+        {
+          "type": "range",
+          "id": "anchor_y",
+          "min": 5,
+          "max": 95,
+          "step": 1,
+          "unit": "%",
+          "label": "Leader Line Vertical Position",
+          "default": 50
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Camel Hero",
+      "blocks": [
+        {
+          "type": "part",
+          "settings": {
+            "label": "Threaded Steel Cap",
+            "description": "Precision leakproof seal",
+            "anchor_y": 14
+          }
+        },
+        {
+          "type": "part",
+          "settings": {
+            "label": "Food-Grade Silicone Ring",
+            "description": "BPA-free thermal gasket",
+            "anchor_y": 28
+          }
+        },
+        {
+          "type": "part",
+          "settings": {
+            "label": "Wide-Mouth Collar",
+            "description": "Rounded pouring lip",
+            "anchor_y": 40
+          }
+        },
+        {
+          "type": "part",
+          "settings": {
+            "label": "Powder-Coated Shell",
+            "description": "Scratch-resistant matte finish",
+            "anchor_y": 56
+          }
+        },
+        {
+          "type": "part",
+          "settings": {
+            "label": "Copper-Lined Vacuum Core",
+            "description": "304 double-wall insulation",
+            "anchor_y": 72
+          }
+        },
+        {
+          "type": "part",
+          "settings": {
+            "label": "Silent Silicone Base",
+            "description": "Anti-slip desk & car cushion",
+            "anchor_y": 88
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,23 @@
+{
+  "name": "camel-shopify-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Camel stainless steel flask Shopify Online Store 2.0 theme (Dawn base)",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "validate": "node scripts/build.mjs --validate-only",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "liquidjs": "^10.31.0"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "sections": {
+    "hero": {
+      "type": "camel-hero",
+      "blocks": {
+        "part_1": {
+          "type": "part",
+          "settings": {
+            "label": "Threaded Steel Cap",
+            "description": "Precision leakproof seal",
+            "anchor_y": 14
+          }
+        },
+        "part_2": {
+          "type": "part",
+          "settings": {
+            "label": "Food-Grade Silicone Ring",
+            "description": "BPA-free thermal gasket",
+            "anchor_y": 28
+          }
+        },
+        "part_3": {
+          "type": "part",
+          "settings": {
+            "label": "Wide-Mouth Collar",
+            "description": "Rounded pouring lip",
+            "anchor_y": 40
+          }
+        },
+        "part_4": {
+          "type": "part",
+          "settings": {
+            "label": "Powder-Coated Shell",
+            "description": "Scratch-resistant matte finish",
+            "anchor_y": 56
+          }
+        },
+        "part_5": {
+          "type": "part",
+          "settings": {
+            "label": "Copper-Lined Vacuum Core",
+            "description": "304 double-wall insulation",
+            "anchor_y": 72
+          }
+        },
+        "part_6": {
+          "type": "part",
+          "settings": {
+            "label": "Silent Silicone Base",
+            "description": "Anti-slip desk & car cushion",
+            "anchor_y": 88
+          }
+        }
+      },
+      "block_order": [
+        "part_1",
+        "part_2",
+        "part_3",
+        "part_4",
+        "part_5",
+        "part_6"
+      ],
+      "settings": {
+        "eyebrow": "[ 01 ] · 304 Vacuum Insulated",
+        "heading": "Precision built for quiet endurance.",
+        "subtext": "Six sealed layers of food-grade stainless steel. Keeps coffee steaming for 12 hours or water ice-cold through a 24-hour journey.",
+        "cta_label": "Shop Collection",
+        "cta_url": "#camel-bottles",
+        "secondary_label": "Read Manifesto",
+        "secondary_url": "#manifesto",
+        "overlay_opacity": 85,
+        "explode_mode": "scroll_sequence",
+        "scroll_runway": 1000,
+        "explode_gap": 18,
+        "show_explode_hint": true,
+        "explode_hint": "Scroll down to separate 6 layers · Scroll up to reassemble"
+      }
+    },
+    "manifesto": {
+      "type": "camel-manifesto",
+      "settings": {
+        "left_meta": "EST 2019 · 304 STEEL",
+        "center_meta": "PRECISION VACUUM ARCHITECTURE",
+        "right_meta": "24H COLD · 12H+ HOT",
+        "statement": "We believe everyday hydration should hold temperature without noise. Six sealed layers of stainless steel engineered to stay ice cold or steaming hot from dawn to midnight.",
+        "subline": "Zero condensation. Taste-neutral interior.",
+        "subline_accent": "Built to outlast every season."
+      }
+    },
+    "shop_by_use": {
+      "type": "camel-shop-by-use",
+      "blocks": {
+        "gym": {
+          "type": "use_card",
+          "settings": {
+            "icon": "gym",
+            "title": "Gym",
+            "subtitle": "Luxura · Sport & gym vacuum bottle",
+            "fallback_url": "#camel-bottles",
+            "link_label": "Shop Gym",
+            "default_asset": "camel-use-gym.jpg",
+            "price": 999
+          }
+        },
+        "office": {
+          "type": "use_card",
+          "settings": {
+            "icon": "office",
+            "title": "Office",
+            "subtitle": "Halo Plus · Shadow black matte",
+            "fallback_url": "#camel-bottles",
+            "link_label": "Shop Office",
+            "default_asset": "camel-use-office.jpg",
+            "price": 949
+          }
+        },
+        "travel": {
+          "type": "use_card",
+          "settings": {
+            "icon": "travel",
+            "title": "Travel",
+            "subtitle": "Spark 1000 ml · 12h cold / 6h hot",
+            "fallback_url": "#camel-bottles",
+            "link_label": "Shop Travel",
+            "default_asset": "camel-use-travel.jpg",
+            "price": 1199
+          }
+        },
+        "school": {
+          "type": "use_card",
+          "settings": {
+            "icon": "school",
+            "title": "School",
+            "subtitle": "Wonder Kids · 550 ml strap carry",
+            "fallback_url": "#camel-bottles",
+            "link_label": "Shop School",
+            "default_asset": "camel-use-school.jpg",
+            "price": 749
+          }
+        },
+        "car": {
+          "type": "use_card",
+          "settings": {
+            "icon": "car",
+            "title": "Car",
+            "subtitle": "Essentia Quickflip · Cup-holder fit",
+            "fallback_url": "#camel-bottles",
+            "link_label": "Shop Car",
+            "default_asset": "camel-use-car.jpg",
+            "price": 849
+          }
+        }
+      },
+      "block_order": [
+        "gym",
+        "office",
+        "travel",
+        "school",
+        "car"
+      ],
+      "settings": {
+        "eyebrow": "[ 02 ] · Everyday Carry",
+        "heading": "Tailored to your routine.",
+        "subtitle": "Hover any card to inspect the bottle in 3D space; select to configure or buy.",
+        "explode_gap": 9
+      }
+    },
+    "bottle_catalog": {
+      "type": "camel-bottle-catalog",
+      "settings": {
+        "eyebrow": "[ 03 ] · Full Lineup",
+        "heading": "All Camel bottles",
+        "subtitle": "Every vacuum flask, sport bottle, tumbler, and pocket mini engineered in 304 steel.",
+        "product_link_mode": "modal",
+        "initial_count": 24,
+        "search_placeholder": "Search bottles (e.g. Halo, MagSnap, Luxura)..."
+      }
+    },
+    "color_switcher": {
+      "type": "camel-color-switcher",
+      "blocks": {
+        "pearl": {
+          "type": "swatch",
+          "settings": {
+            "color_name": "Halo Plus · Arctic Pearl",
+            "finish_note": "Soft stone matte finish · Double-wall steel",
+            "swatch_color": "#E6E3DA",
+            "section_bg": "#11100D",
+            "default_asset": "camel-swatch-pearl.jpg",
+            "product_url": "#camel-bottles"
+          }
+        },
+        "obsidian": {
+          "type": "swatch",
+          "settings": {
+            "color_name": "Halo Plus · Shadow Black",
+            "finish_note": "Deep matte black powder coat",
+            "swatch_color": "#242424",
+            "section_bg": "#080808",
+            "default_asset": "camel-swatch-black.jpg",
+            "product_url": "#camel-bottles"
+          }
+        },
+        "emerald": {
+          "type": "swatch",
+          "settings": {
+            "color_name": "Halo Plus · Emerald Forest",
+            "finish_note": "Botanical green vacuum insulated coat",
+            "swatch_color": "#33594D",
+            "section_bg": "#08100D",
+            "default_asset": "camel-swatch-emerald.jpg",
+            "product_url": "#camel-bottles"
+          }
+        },
+        "twilight": {
+          "type": "swatch",
+          "settings": {
+            "color_name": "Halo Plus · Twilight Mist",
+            "finish_note": "Muted slate violet satin finish",
+            "swatch_color": "#7A748A",
+            "section_bg": "#0D0B12",
+            "default_asset": "camel-swatch-purple.jpg",
+            "product_url": "#camel-bottles"
+          }
+        }
+      },
+      "block_order": [
+        "pearl",
+        "obsidian",
+        "emerald",
+        "twilight"
+      ],
+      "settings": {
+        "eyebrow": "[ 04 ] · Halo Plus Finishes",
+        "heading": "Four mineral tones, zero glare.",
+        "subtitle": "Select a finish to preview the bottle and shift the ambient studio surface.",
+        "link_label": "Inspect & Buy"
+      }
+    },
+    "hot_proof": {
+      "type": "camel-hot-proof",
+      "blocks": {
+        "hr_0": {
+          "type": "milestone",
+          "settings": {
+            "time_label": "0 hr",
+            "temp_value": "95°C",
+            "note": "Freshly poured & sealed"
+          }
+        },
+        "hr_12": {
+          "type": "milestone",
+          "settings": {
+            "time_label": "12 hr",
+            "temp_value": "82°C",
+            "note": "Still steaming for tea & coffee"
+          }
+        },
+        "hr_24": {
+          "type": "milestone",
+          "settings": {
+            "time_label": "24 hr",
+            "temp_value": "71°C",
+            "note": "Piping hot the next morning"
+          }
+        }
+      },
+      "block_order": [
+        "hr_0",
+        "hr_12",
+        "hr_24"
+      ],
+      "settings": {
+        "eyebrow": "[ 05 ] · Thermal Retention Proof",
+        "heading": "Verified 24-hour heat retention.",
+        "subtitle": "Measured with 95°C boiling water at 22°C ambient room temperature."
+      }
+    },
+    "reviews": {
+      "type": "camel-reviews",
+      "blocks": {
+        "rev_1": {
+          "type": "review",
+          "settings": {
+            "quote": "Poured boiling chai at 7 AM before my train and it was still genuinely hot at 9 PM. Zero condensation in my laptop sleeve.",
+            "author": "Rohan Kulkarni · Pune",
+            "product_note": "Halo Plus · Shadow Black"
+          }
+        },
+        "rev_2": {
+          "type": "review",
+          "settings": {
+            "quote": "Fits my car cup-holder cleanly and the flip lid never drips. The matte finish still looks brand new after three months at the gym.",
+            "author": "Meera Nair · Bengaluru",
+            "product_note": "Essentia Quickflip · Olive Green"
+          }
+        },
+        "rev_3": {
+          "type": "review",
+          "settings": {
+            "quote": "Light enough for a school backpack and tough enough for weekend treks. Ice stays solid through an entire afternoon in traffic.",
+            "author": "Siddharth Verma · Delhi",
+            "product_note": "Spark 1000 ml · Cream & Grey"
+          }
+        }
+      },
+      "block_order": [
+        "rev_1",
+        "rev_2",
+        "rev_3"
+      ],
+      "settings": {
+        "eyebrow": "[ 06 ] · Verified Reviews",
+        "heading": "Trusted on desks, trails, and commutes.",
+        "subtitle": "Feedback from daily Camel flask owners across India.",
+        "rating_summary": "4.9 / 5 from 4,200+ buyers"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "manifesto",
+    "shop_by_use",
+    "bottle_catalog",
+    "color_switcher",
+    "hot_proof",
+    "reviews"
+  ]
+}

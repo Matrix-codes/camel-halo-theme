@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "main": {
+      "type": "camel-main-product",
+      "settings": {
+        "eyebrow": "304 Stainless Steel · Vacuum Insulated",
+        "add_label": "Add to Cart",
+        "show_dynamic_checkout": true
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

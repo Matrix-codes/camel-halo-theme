@@ -1,0 +1,70 @@
+<section class="camel-page-section" data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-section-head">
+      <span class="camel-eyebrow">Search</span>
+      <h1 class="camel-section-title">{{ section.settings.heading | default: 'Search Camel' | escape }}</h1>
+    </div>
+
+    <form action="{{ routes.search_url }}" method="get" role="search" class="camel-newsletter__form" style="max-width:480px;margin-bottom:32px;">
+      <input
+        type="search"
+        name="q"
+        value="{{ search.terms | escape }}"
+        placeholder="Search flasks, tumblers, capacities..."
+        class="camel-newsletter__input"
+      >
+      <button type="submit" class="camel-btn-primary">Search</button>
+    </form>
+
+    {%- if search.performed -%}
+      {%- paginate search.results by 24 -%}
+        <div class="camel-catalog__grid">
+          {%- for item in search.results -%}
+            {%- if item.object_type == 'product' -%}
+              <article class="camel-bottle-card">
+                <div class="camel-bottle-card__media">
+                  {%- if item.featured_image != blank -%}
+                    <img
+                      class="camel-bottle-card__img"
+                      src="{{ item.featured_image | image_url: width: 560, format: 'webp' }}"
+                      alt="{{ item.title | escape }}"
+                      width="560"
+                      height="560"
+                      loading="lazy"
+                    >
+                  {%- endif -%}
+                </div>
+                <div class="camel-bottle-card__body">
+                  <div>
+                    <span class="camel-bottle-card__cat">{{ item.type | default: 'Camel Flask' | escape }}</span>
+                    <h2 class="camel-bottle-card__title">{{ item.title | escape }}</h2>
+                  </div>
+                  <div class="camel-bottle-card__foot">
+                    <span class="camel-bottle-card__price">{{ item.price | money }}</span>
+                    <a href="{{ item.url }}" class="camel-bottle-card__link"><span>View bottle →</span></a>
+                  </div>
+                </div>
+              </article>
+            {%- endif -%}
+          {%- else -%}
+            <div class="camel-catalog__empty">No results found for "{{ search.terms | escape }}".</div>
+          {%- endfor -%}
+        </div>
+      {%- endpaginate -%}
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Search",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Search Camel"
+    }
+  ]
+}
+{% endschema %}

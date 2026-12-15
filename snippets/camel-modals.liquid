@@ -1,0 +1,223 @@
+{% comment %}
+  In-page Bottle Quick-View Modal, Slide-Over Cart Drawer, and Express Checkout Modal.
+  Keeps browsing, Buy Now, and checkout inside the storefront without external redirects.
+{% endcomment %}
+
+<div class="camel-modal" id="CamelBottleModal" role="dialog" aria-modal="true" aria-labelledby="CamelModalTitle" hidden data-bottle-modal>
+  <div class="camel-modal__backdrop" data-modal-close></div>
+  <div class="camel-modal__dialog">
+    <button type="button" class="camel-modal__close" aria-label="{{ 'general.accessibility.close' | t }}" data-modal-close>
+      {% render 'tabler-icon', name: 'close', size: 18 %}
+    </button>
+
+    <div class="camel-modal__grid">
+      <div class="camel-modal__media">
+        <img
+          src="{{ 'camel-use-office.jpg' | asset_url }}"
+          alt=""
+          class="camel-modal__img"
+          width="560"
+          height="560"
+          data-modal-img
+        >
+      </div>
+
+      <div class="camel-modal__body">
+        <span class="camel-eyebrow" data-modal-category>Vacuum Flask</span>
+        <h2 id="CamelModalTitle" class="camel-modal__title" data-modal-title>Camel Flask</h2>
+        <div class="camel-modal__price-row">
+          <span class="camel-modal__price" data-modal-price>₹949</span>
+          <span class="camel-modal__tax">Incl. of all taxes · Free shipping ₹999+</span>
+        </div>
+        <p class="camel-modal__desc" data-modal-desc>304 Food-Grade Stainless Steel · Double-Wall Vacuum Insulated · Leakproof Seal</p>
+
+        <div class="camel-modal__sizes">
+          <span class="camel-modal__qty-label">Capacity</span>
+          <div class="camel-size-pills" role="group" aria-label="Select flask capacity" data-modal-sizes>
+            <button type="button" class="camel-size-pill is-active" data-size="500 ml" data-delta="0">500 ml</button>
+            <button type="button" class="camel-size-pill" data-size="750 ml" data-delta="150">750 ml</button>
+            <button type="button" class="camel-size-pill" data-size="1000 ml" data-delta="300">1000 ml</button>
+          </div>
+        </div>
+
+        <ul class="camel-modal__specs">
+          <li>24 hr cold · 12 hr+ hot retention</li>
+          <li>BPA-free silicone thermal gasket</li>
+          <li>1-year leakproof &amp; vacuum warranty</li>
+        </ul>
+
+        <div class="camel-modal__qty">
+          <span class="camel-modal__qty-label">Quantity</span>
+          <div class="camel-qty-stepper">
+            <button type="button" class="camel-qty-stepper__btn" aria-label="Decrease quantity" data-modal-qty-dec>&minus;</button>
+            <span class="camel-qty-stepper__val" data-modal-qty-val>1</span>
+            <button type="button" class="camel-qty-stepper__btn" aria-label="Increase quantity" data-modal-qty-inc>+</button>
+          </div>
+        </div>
+
+        <div class="camel-modal__actions">
+          <button type="button" class="camel-btn-outline camel-modal__add" data-modal-add>
+            Add to Cart
+          </button>
+          <button type="button" class="camel-btn-primary camel-modal__buy" data-modal-buy>
+            Buy Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="camel-drawer" id="CamelCartDrawer" role="dialog" aria-modal="true" aria-labelledby="CamelCartTitle" hidden data-cart-drawer>
+  <div class="camel-drawer__backdrop" data-cart-close></div>
+  <div class="camel-drawer__panel">
+    <div class="camel-drawer__head">
+      <h2 id="CamelCartTitle" class="camel-drawer__title">Your Cart (<span data-cart-drawer-count>0</span>)</h2>
+      <button type="button" class="camel-modal__close" aria-label="{{ 'general.accessibility.close' | t }}" data-cart-close>
+        {% render 'tabler-icon', name: 'close', size: 18 %}
+      </button>
+    </div>
+
+    <div class="camel-drawer__ship-bar">
+      <p class="camel-drawer__ship-text" data-cart-ship-text>Add ₹999 for free express delivery</p>
+      <div class="camel-drawer__ship-track" aria-hidden="true">
+        <div class="camel-drawer__ship-fill" data-cart-ship-fill></div>
+      </div>
+    </div>
+
+    <div class="camel-drawer__items" data-cart-items></div>
+
+    <div class="camel-drawer__foot">
+      <div class="camel-drawer__summary">
+        <div class="camel-drawer__summary-row">
+          <span>Shipping</span>
+          <span data-cart-shipping>—</span>
+        </div>
+        <div class="camel-drawer__summary-row camel-drawer__summary-row--total">
+          <span>Subtotal</span>
+          <span data-cart-subtotal>₹0</span>
+        </div>
+      </div>
+
+      <button type="button" class="camel-btn-primary camel-drawer__buy" data-cart-buy disabled>
+        Buy Now
+      </button>
+
+      <div class="camel-drawer__subactions">
+        <button type="button" class="camel-btn-outline camel-drawer__continue" data-cart-close>
+          Continue Browsing
+        </button>
+        <button type="button" class="camel-drawer__clear-link" data-cart-clear>
+          Clear Cart
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="camel-modal" id="CamelCheckoutModal" role="dialog" aria-modal="true" aria-labelledby="CamelCheckoutTitle" hidden data-checkout-modal>
+  <div class="camel-modal__backdrop" data-checkout-close></div>
+  <div class="camel-modal__dialog camel-checkout__dialog">
+    <button type="button" class="camel-modal__close" aria-label="{{ 'general.accessibility.close' | t }}" data-checkout-close>
+      {% render 'tabler-icon', name: 'close', size: 18 %}
+    </button>
+
+    <div class="camel-checkout__form-view" data-checkout-form-view>
+      <span class="camel-eyebrow">Camel Direct Checkout</span>
+      <h2 id="CamelCheckoutTitle" class="camel-modal__title">Complete your order</h2>
+
+      <div class="camel-checkout__grid">
+        <form class="camel-checkout__form" data-checkout-form>
+          <div class="camel-checkout__field-row">
+            <label class="camel-checkout__field">
+              <span>Full Name</span>
+              <input type="text" name="name" required placeholder="Aarav Sharma" autocomplete="name">
+            </label>
+            <label class="camel-checkout__field">
+              <span>Phone / WhatsApp</span>
+              <input type="tel" name="phone" required placeholder="9876543210" autocomplete="tel">
+            </label>
+          </div>
+
+          <label class="camel-checkout__field">
+            <span>Email Address</span>
+            <input type="email" name="email" required placeholder="you@example.com" autocomplete="email">
+          </label>
+
+          <label class="camel-checkout__field">
+            <span>Delivery Address</span>
+            <input type="text" name="address" required placeholder="House / Flat No., Street, Landmark" autocomplete="street-address">
+          </label>
+
+          <div class="camel-checkout__field-row">
+            <label class="camel-checkout__field">
+              <span>City</span>
+              <input type="text" name="city" required placeholder="Mumbai" autocomplete="address-level2">
+            </label>
+            <label class="camel-checkout__field">
+              <span>PIN Code</span>
+              <input type="text" name="pin" required pattern="[0-9]{6}" maxlength="6" placeholder="400001" autocomplete="postal-code">
+            </label>
+          </div>
+
+          <div class="camel-checkout__payments">
+            <span class="camel-modal__qty-label">Payment Method</span>
+            <div class="camel-payment-options">
+              <label class="camel-payment-option">
+                <input type="radio" name="payment" value="UPI / QR" checked>
+                <span>UPI / QR</span>
+              </label>
+              <label class="camel-payment-option">
+                <input type="radio" name="payment" value="Card">
+                <span>Debit / Credit Card</span>
+              </label>
+              <label class="camel-payment-option">
+                <input type="radio" name="payment" value="Cash on Delivery">
+                <span>Cash on Delivery</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="camel-btn-primary camel-checkout__submit" data-checkout-submit>
+            Place Order
+          </button>
+        </form>
+
+        <aside class="camel-checkout__summary">
+          <h3 class="camel-checkout__summary-title">Order Summary</h3>
+          <div class="camel-checkout__items" data-checkout-items></div>
+          <div class="camel-checkout__totals">
+            <div class="camel-drawer__summary-row">
+              <span>Subtotal</span>
+              <span data-checkout-subtotal>₹0</span>
+            </div>
+            <div class="camel-drawer__summary-row">
+              <span>Express Shipping</span>
+              <span data-checkout-shipping>Free</span>
+            </div>
+            <div class="camel-drawer__summary-row camel-drawer__summary-row--total">
+              <span>Total</span>
+              <span data-checkout-total>₹0</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div class="camel-checkout__success" hidden data-checkout-success-view>
+      <div class="camel-checkout__check">
+        {% render 'tabler-icon', name: 'check', size: 22 %}
+      </div>
+      <span class="camel-eyebrow">Order Confirmed</span>
+      <h2 class="camel-modal__title">Thank you, <span data-order-customer></span></h2>
+      <p class="camel-modal__desc">
+        Order <strong data-order-id>#CML-10001</strong> via <span data-order-payment>UPI / QR</span> has been placed.
+        Estimated dispatch within 24 hours · Delivery in 2–4 business days.
+      </p>
+      <div class="camel-checkout__success-box" data-order-summary-copy></div>
+      <button type="button" class="camel-btn-primary" data-checkout-done>
+        Continue Shopping
+      </button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,75 @@
+<section class="camel-page-section" data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-section-head">
+      <span class="camel-eyebrow">Collection</span>
+      <h1 class="camel-section-title">{{ collection.title | escape }}</h1>
+      {%- if collection.description != blank -%}
+        <div class="camel-section-subtitle">{{ collection.description }}</div>
+      {%- endif -%}
+    </div>
+
+    {%- paginate collection.products by section.settings.products_per_page -%}
+      <div class="camel-catalog__grid">
+        {%- for product in collection.products -%}
+          <article class="camel-bottle-card">
+            <div class="camel-bottle-card__media">
+              {%- if product.featured_image != blank -%}
+                <img
+                  class="camel-bottle-card__img"
+                  src="{{ product.featured_image | image_url: width: 560, format: 'webp' }}"
+                  alt="{{ product.title | escape }}"
+                  width="560"
+                  height="560"
+                  loading="lazy"
+                  decoding="async"
+                >
+              {%- endif -%}
+            </div>
+            <div class="camel-bottle-card__body">
+              <div>
+                <span class="camel-bottle-card__cat">{{ product.type | default: 'Camel Flask' | escape }}</span>
+                <h2 class="camel-bottle-card__title">{{ product.title | escape }}</h2>
+              </div>
+              <div class="camel-bottle-card__foot">
+                <span class="camel-bottle-card__price">{{ product.price | money }}</span>
+                <a href="{{ product.url }}" class="camel-bottle-card__link">
+                  <span>View bottle →</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        {%- else -%}
+          <div class="camel-catalog__empty">No products in this collection yet.</div>
+        {%- endfor -%}
+      </div>
+
+      {%- if paginate.pages > 1 -%}
+        <div class="camel-catalog__footer">
+          {%- if paginate.previous -%}
+            <a href="{{ paginate.previous.url }}" class="camel-btn-outline">Previous</a>
+          {%- endif -%}
+          {%- if paginate.next -%}
+            <a href="{{ paginate.next.url }}" class="camel-btn-outline">Next</a>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+    {%- endpaginate -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Collection Grid",
+  "settings": [
+    {
+      "type": "range",
+      "id": "products_per_page",
+      "min": 8,
+      "max": 48,
+      "step": 4,
+      "label": "Products per page",
+      "default": 24
+    }
+  ]
+}
+{% endschema %}

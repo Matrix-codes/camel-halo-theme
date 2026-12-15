@@ -1,0 +1,219 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Camel — Dawn OS 2.0",
+    "theme_version": "1.0.0",
+    "theme_author": "Camel",
+    "theme_documentation_url": "https://help.shopify.com/en/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/"
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "select",
+        "id": "default_theme_mode",
+        "label": "Default Color Mode",
+        "options": [
+          { "value": "dark", "label": "Dark Luxury" },
+          { "value": "light", "label": "Light Editorial" }
+        ],
+        "default": "dark"
+      },
+      {
+        "type": "header",
+        "content": "Camel Dark Luxury Palette"
+      },
+      {
+        "type": "color",
+        "id": "color_white",
+        "label": "Page Canvas / Primary Background",
+        "default": "#050505"
+      },
+      {
+        "type": "color",
+        "id": "color_cream",
+        "label": "Elevated Section Background",
+        "default": "#0B0B0B"
+      },
+      {
+        "type": "color",
+        "id": "color_card",
+        "label": "Card Surface",
+        "default": "#121212"
+      },
+      {
+        "type": "color",
+        "id": "color_border",
+        "label": "Hairline Border",
+        "default": "#262626"
+      },
+      {
+        "type": "color",
+        "id": "color_text",
+        "label": "Primary Foreground & Inverse CTA",
+        "default": "#F5F3EE"
+      },
+      {
+        "type": "color",
+        "id": "color_muted",
+        "label": "Muted Text",
+        "default": "#8E8D89"
+      },
+      {
+        "type": "color",
+        "id": "color_accent",
+        "label": "Accent (Warm Champagne Brass)",
+        "default": "#C9A461"
+      },
+      {
+        "type": "color",
+        "id": "color_shadow",
+        "label": "Ambient Shadow Tint",
+        "default": "#000000"
+      }
+    ]
+  },
+  {
+    "name": "Typography",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "type_header_font",
+        "default": "manrope_n5",
+        "label": "Headings Font",
+        "info": "Manrope (Weight 500) recommended."
+      },
+      {
+        "type": "range",
+        "id": "heading_scale",
+        "min": 85,
+        "max": 130,
+        "step": 5,
+        "unit": "%",
+        "label": "Heading Font Scale",
+        "default": 100
+      },
+      {
+        "type": "font_picker",
+        "id": "type_body_font",
+        "default": "inter_n4",
+        "label": "Body Font",
+        "info": "Inter (Weight 400) recommended."
+      },
+      {
+        "type": "range",
+        "id": "body_scale",
+        "min": 90,
+        "max": 120,
+        "step": 5,
+        "unit": "%",
+        "label": "Body Font Scale",
+        "default": 100
+      },
+      {
+        "type": "checkbox",
+        "id": "load_google_fonts",
+        "label": "Load Manrope (500) & Inter (400) stylesheet fallback",
+        "default": true,
+        "info": "Ensures exact Manrope 500 and Inter 400 rendering across all browsers."
+      }
+    ]
+  },
+  {
+    "name": "Layout & Radii",
+    "settings": [
+      {
+        "type": "range",
+        "id": "page_width",
+        "min": 1040,
+        "max": 1440,
+        "step": 40,
+        "unit": "px",
+        "label": "Max Container Width",
+        "default": 1280
+      },
+      {
+        "type": "range",
+        "id": "spacing_unit",
+        "min": 4,
+        "max": 12,
+        "step": 2,
+        "unit": "px",
+        "label": "Base Spacing Unit (8px scale)",
+        "default": 8
+      },
+      {
+        "type": "range",
+        "id": "radius_button",
+        "min": 0,
+        "max": 16,
+        "step": 1,
+        "unit": "px",
+        "label": "Button Corner Radius",
+        "default": 4
+      },
+      {
+        "type": "range",
+        "id": "radius_card",
+        "min": 0,
+        "max": 20,
+        "step": 1,
+        "unit": "px",
+        "label": "Card Corner Radius",
+        "default": 6
+      },
+      {
+        "type": "range",
+        "id": "radius_block",
+        "min": 0,
+        "max": 24,
+        "step": 1,
+        "unit": "px",
+        "label": "Block Corner Radius",
+        "default": 12
+      }
+    ]
+  },
+  {
+    "name": "WhatsApp Support",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "whatsapp_enabled",
+        "label": "Show floating WhatsApp button",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "whatsapp_number",
+        "label": "WhatsApp Phone Number",
+        "info": "Country code + number without + or spaces (e.g. 919876543210)",
+        "default": "919876543210"
+      },
+      {
+        "type": "text",
+        "id": "whatsapp_label",
+        "label": "Button Accessible / Hover Label",
+        "default": "Chat on WhatsApp"
+      },
+      {
+        "type": "text",
+        "id": "whatsapp_message",
+        "label": "Default Prefilled Message",
+        "default": "Hi Camel team, I have a question about your stainless steel flasks."
+      }
+    ]
+  },
+  {
+    "name": "Favicon",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon image",
+        "info": "32x32px PNG recommended"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "motionsites-web-builder": {
+      "commit": "a57e6d245ec4982fd804db5ac38711569bdfd094",
+      "computedHash": "92c8ab1f451c9a0815216b10b6209fab280cb3a5dd5bf132425983fa82c417f9",
+      "skillPath": "plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md",
+      "source": "Motionsites-AI/claude-skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

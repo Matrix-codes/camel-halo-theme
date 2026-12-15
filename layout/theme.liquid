@@ -1,0 +1,118 @@
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+    {%- endif -%}
+
+    <title>
+      {{ page_title }}
+      {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
+      {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+    </title>
+
+    {%- if page_description -%}
+      <meta name="description" content="{{ page_description | escape }}">
+    {%- endif -%}
+
+    {{ content_for_header }}
+
+    {%- if settings.load_google_fonts -%}
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500&family=Manrope:wght@400;500;600&display=swap"
+      >
+    {%- endif -%}
+
+    {%- style -%}
+      {{ settings.type_header_font | font_face: font_display: 'swap' }}
+      {{ settings.type_body_font | font_face: font_display: 'swap' }}
+
+      html,
+      body {
+        background-color: {{ settings.color_white | default: '#050505' }};
+        color: {{ settings.color_text | default: '#F5F3EE' }};
+      }
+
+      :root {
+        --camel-white: {{ settings.color_white | default: '#050505' }};
+        --camel-cream: {{ settings.color_cream | default: '#0B0B0B' }};
+        --camel-card: {{ settings.color_card | default: '#121212' }};
+        --camel-border: {{ settings.color_border | default: '#262626' }};
+        --camel-text: {{ settings.color_text | default: '#F5F3EE' }};
+        --camel-muted: {{ settings.color_muted | default: '#8E8D89' }};
+        --camel-accent: {{ settings.color_accent | default: '#C9A461' }};
+        --camel-shadow: {{ settings.color_shadow | default: '#000000' }};
+
+        --camel-font-heading: {{ settings.type_header_font.family | default: 'Manrope' }}, {{ settings.type_header_font.fallback_families | default: 'sans-serif' }};
+        --camel-font-serif: 'Instrument Serif', Georgia, serif;
+        --camel-font-body: {{ settings.type_body_font.family | default: 'Inter' }}, {{ settings.type_body_font.fallback_families | default: 'sans-serif' }};
+        --camel-heading-scale: {{ settings.heading_scale | default: 100 | divided_by: 100.0 }};
+        --camel-body-scale: {{ settings.body_scale | default: 100 | divided_by: 100.0 }};
+
+        --camel-page-width: {{ settings.page_width | default: 1320 }}px;
+        --camel-space: {{ settings.spacing_unit | default: 8 }}px;
+        --camel-radius-btn: {{ settings.radius_button | default: 999 }}px;
+        --camel-radius-card: {{ settings.radius_card | default: 12 }}px;
+        --camel-radius-block: {{ settings.radius_block | default: 20 }}px;
+      }
+    {%- endstyle -%}
+
+    {{ 'camel-tokens.css' | asset_url | stylesheet_tag }}
+    {{ 'camel-sections.css' | asset_url | stylesheet_tag }}
+
+    <script>
+      (function () {
+        document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+        var fallbackMode = {{ settings.default_theme_mode | default: 'dark' | json }};
+        try {
+          var saved = localStorage.getItem('camel_theme_mode');
+          document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved : fallbackMode;
+        } catch (e) {
+          document.documentElement.dataset.theme = fallbackMode;
+        }
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div class="camel-grain" aria-hidden="true"></div>
+    <a class="camel-skip-link" href="#MainContent">
+      {{ 'general.accessibility.skip_to_content' | t }}
+    </a>
+
+    {% sections 'header-group' %}
+
+    <main id="MainContent" role="main" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+
+    {% sections 'footer-group' %}
+
+    {%- if settings.whatsapp_enabled and settings.whatsapp_number != blank -%}
+      {%- assign wa_number = settings.whatsapp_number | remove: '+' | remove: ' ' | remove: '-' -%}
+      <a
+        href="https://wa.me/{{ wa_number }}?text={{ settings.whatsapp_message | url_encode }}"
+        class="camel-whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="{{ settings.whatsapp_label | default: 'Chat on WhatsApp' | escape }}"
+      >
+        {% render 'tabler-icon', name: 'whatsapp', size: 18 %}
+        <span>{{ settings.whatsapp_label | default: 'WhatsApp' | escape }}</span>
+      </a>
+    {%- endif -%}
+
+    {% render 'camel-modals' %}
+
+    <script src="{{ 'camel-theme.js' | asset_url }}" defer="defer"></script>
+  </body>
+</html>

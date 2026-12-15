@@ -1,0 +1,157 @@
+<header class="camel-header" data-section-id="{{ section.id }}">
+  <div class="camel-container camel-header__inner">
+    <button
+      type="button"
+      class="camel-header__menu-btn"
+      aria-expanded="false"
+      aria-controls="CamelMobileNav-{{ section.id }}"
+      aria-label="{{ 'general.accessibility.open_menu' | t }}"
+      data-camel-menu-toggle
+    >
+      {% render 'tabler-icon', name: 'menu', size: 20 %}
+    </button>
+
+    <a href="{{ routes.root_url }}" class="camel-header__logo">
+      {{ section.settings.wordmark | default: 'CAMEL' | escape }}
+    </a>
+
+    <nav class="camel-header__nav" aria-label="Primary navigation">
+      {%- if section.settings.menu != blank -%}
+        {%- for link in section.settings.menu.links -%}
+          <a href="{{ link.url }}" class="camel-header__link">{{ link.title | escape }}</a>
+        {%- endfor -%}
+      {%- else -%}
+        {%- if section.settings.nav_1_label != blank -%}
+          <a href="{{ section.settings.nav_1_url | default: routes.all_products_collection_url }}" class="camel-header__link">
+            {{ section.settings.nav_1_label | escape }}
+          </a>
+        {%- endif -%}
+        {%- if section.settings.nav_2_label != blank -%}
+          <a href="{{ section.settings.nav_2_url | default: '#hot-proof' }}" class="camel-header__link">
+            {{ section.settings.nav_2_label | escape }}
+          </a>
+        {%- endif -%}
+        {%- if section.settings.nav_3_label != blank -%}
+          <a href="{{ section.settings.nav_3_url | default: '#reviews' }}" class="camel-header__link">
+            {{ section.settings.nav_3_label | escape }}
+          </a>
+        {%- endif -%}
+      {%- endif -%}
+    </nav>
+
+    <div class="camel-header__actions">
+      <button
+        type="button"
+        class="camel-theme-toggle"
+        aria-label="Toggle light or dark mode"
+        aria-pressed="false"
+        data-theme-toggle
+      >
+        <span class="camel-theme-toggle__sun">{% render 'tabler-icon', name: 'sun', size: 17 %}</span>
+        <span class="camel-theme-toggle__moon">{% render 'tabler-icon', name: 'moon', size: 17 %}</span>
+      </button>
+
+      <a href="{{ routes.cart_url }}" class="camel-header__cart" aria-label="{{ 'sections.header.cart_label' | t }}" data-cart-open>
+        {% render 'tabler-icon', name: 'cart', size: 18 %}
+        <span>{{ section.settings.cart_label | default: 'Cart' | escape }}</span>
+        <span class="camel-header__cart-count" aria-live="polite" data-cart-count>{{ cart.item_count }}</span>
+      </a>
+    </div>
+  </div>
+
+  <nav
+    id="CamelMobileNav-{{ section.id }}"
+    class="camel-mobile-drawer"
+    aria-label="Mobile navigation"
+    data-camel-mobile-drawer
+  >
+    {%- if section.settings.menu != blank -%}
+      {%- for link in section.settings.menu.links -%}
+        <a href="{{ link.url }}" class="camel-mobile-drawer__link">{{ link.title | escape }}</a>
+      {%- endfor -%}
+    {%- else -%}
+      {%- if section.settings.nav_1_label != blank -%}
+        <a href="{{ section.settings.nav_1_url | default: routes.all_products_collection_url }}" class="camel-mobile-drawer__link">
+          {{ section.settings.nav_1_label | escape }}
+        </a>
+      {%- endif -%}
+      {%- if section.settings.nav_2_label != blank -%}
+        <a href="{{ section.settings.nav_2_url | default: '#hot-proof' }}" class="camel-mobile-drawer__link">
+          {{ section.settings.nav_2_label | escape }}
+        </a>
+      {%- endif -%}
+      {%- if section.settings.nav_3_label != blank -%}
+        <a href="{{ section.settings.nav_3_url | default: '#reviews' }}" class="camel-mobile-drawer__link">
+          {{ section.settings.nav_3_label | escape }}
+        </a>
+      {%- endif -%}
+    {%- endif -%}
+    <a href="{{ routes.cart_url }}" class="camel-mobile-drawer__link" data-cart-open>
+      {{ section.settings.cart_label | default: 'Cart' | escape }} (<span data-cart-count>{{ cart.item_count }}</span>)
+    </a>
+  </nav>
+</header>
+
+{% schema %}
+{
+  "name": "Camel Header",
+  "class": "camel-header-section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "wordmark",
+      "label": "Brand Wordmark",
+      "default": "CAMEL"
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Navigation Menu (optional)",
+      "info": "Leave empty to use the editable Shop / Story / Reviews links below."
+    },
+    {
+      "type": "header",
+      "content": "Default Navigation Links"
+    },
+    {
+      "type": "text",
+      "id": "nav_1_label",
+      "label": "Link 1 Label",
+      "default": "Shop"
+    },
+    {
+      "type": "url",
+      "id": "nav_1_url",
+      "label": "Link 1 URL"
+    },
+    {
+      "type": "text",
+      "id": "nav_2_label",
+      "label": "Link 2 Label",
+      "default": "Story"
+    },
+    {
+      "type": "url",
+      "id": "nav_2_url",
+      "label": "Link 2 URL"
+    },
+    {
+      "type": "text",
+      "id": "nav_3_label",
+      "label": "Link 3 Label",
+      "default": "Reviews"
+    },
+    {
+      "type": "url",
+      "id": "nav_3_url",
+      "label": "Link 3 URL"
+    },
+    {
+      "type": "text",
+      "id": "cart_label",
+      "label": "Cart Label",
+      "default": "Cart"
+    }
+  ]
+}
+{% endschema %}

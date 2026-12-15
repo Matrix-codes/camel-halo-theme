@@ -1,0 +1,118 @@
+<section class="camel-page-section" data-section-id="{{ section.id }}">
+  <div class="camel-container">
+    <div class="camel-pdp">
+      <div class="camel-pdp__gallery">
+        {%- assign featured = product.selected_or_first_available_variant.featured_image | default: product.featured_image -%}
+        {%- if featured != blank -%}
+          <img
+            class="camel-pdp__img"
+            src="{{ featured | image_url: width: 960, format: 'webp' }}"
+            alt="{{ featured.alt | default: product.title | escape }}"
+            width="960"
+            height="{{ 960 | divided_by: featured.aspect_ratio | round }}"
+            loading="eager"
+          >
+        {%- else -%}
+          <div class="camel-explode__placeholder">Product image</div>
+        {%- endif -%}
+      </div>
+
+      <div class="camel-pdp__info">
+        {%- if section.settings.eyebrow != blank -%}
+          <span class="camel-eyebrow">{{ section.settings.eyebrow | escape }}</span>
+        {%- endif -%}
+
+        <h1 class="camel-section-title">{{ product.title | escape }}</h1>
+
+        <div class="camel-modal__price-row">
+          <span class="camel-modal__price">{{ product.selected_or_first_available_variant.price | money }}</span>
+          {%- if product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price -%}
+            <span class="camel-modal__tax"><s>{{ product.selected_or_first_available_variant.compare_at_price | money }}</s></span>
+          {%- endif -%}
+        </div>
+
+        {%- if product.description != blank -%}
+          <div class="camel-pdp__desc">{{ product.description }}</div>
+        {%- endif -%}
+
+        {%- form 'product', product, id: 'CamelProductForm', class: 'camel-pdp__form' -%}
+          {%- unless product.has_only_default_variant -%}
+            <label class="camel-checkout__field">
+              <span>Select Option</span>
+              <select name="id" class="camel-catalog__search">
+                {%- for variant in product.variants -%}
+                  <option
+                    value="{{ variant.id }}"
+                    {% if variant == product.selected_or_first_available_variant %}selected="selected"{% endif %}
+                    {% unless variant.available %}disabled="disabled"{% endunless %}
+                  >
+                    {{ variant.title | escape }} — {{ variant.price | money }}{% unless variant.available %} (Sold out){% endunless %}
+                  </option>
+                {%- endfor -%}
+              </select>
+            </label>
+          {%- else -%}
+            <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+          {%- endunless -%}
+
+          <div class="camel-modal__qty">
+            <label for="CamelProductQty-{{ section.id }}" class="camel-modal__qty-label">Quantity</label>
+            <input
+              id="CamelProductQty-{{ section.id }}"
+              type="number"
+              name="quantity"
+              min="1"
+              value="1"
+              class="camel-catalog__search camel-pdp__qty-input"
+            >
+          </div>
+
+          <div class="camel-pdp__actions">
+            <button
+              type="submit"
+              name="add"
+              class="camel-btn-primary"
+              {% unless product.selected_or_first_available_variant.available %}disabled{% endunless %}
+            >
+              {%- if product.selected_or_first_available_variant.available -%}
+                {{ section.settings.add_label | default: 'Add to Cart' | escape }}
+              {%- else -%}
+                Sold Out
+              {%- endif -%}
+            </button>
+
+            {%- if section.settings.show_dynamic_checkout -%}
+              {{ form | payment_button }}
+            {%- endif -%}
+          </div>
+        {%- endform -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Camel Product Details",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "304 Stainless Steel · Vacuum Insulated"
+    },
+    {
+      "type": "text",
+      "id": "add_label",
+      "label": "Add to Cart Label",
+      "default": "Add to Cart"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_dynamic_checkout",
+      "label": "Show Shopify Buy Now button",
+      "default": true
+    }
+  ]
+}
+{% endschema %}
